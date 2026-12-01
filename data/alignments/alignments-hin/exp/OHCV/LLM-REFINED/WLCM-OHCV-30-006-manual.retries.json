@@ -1,0 +1,10 @@
+{
+  "edition": "OHCV",
+  "chapter_id": "30006",
+  "passes": 1,
+  "retried_verses": [
+    "30006001",
+    "30006004",
+    "30006007"
+  ]
+}
