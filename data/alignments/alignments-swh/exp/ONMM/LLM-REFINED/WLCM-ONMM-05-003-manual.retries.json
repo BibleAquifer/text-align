@@ -1,0 +1,10 @@
+{
+  "edition": "ONMM",
+  "chapter_id": "05003",
+  "passes": 1,
+  "retried_verses": [
+    "05003005",
+    "05003011",
+    "05003017"
+  ]
+}
