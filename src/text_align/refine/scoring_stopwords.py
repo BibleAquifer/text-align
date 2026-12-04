@@ -75,6 +75,14 @@ _CORE: dict[str, frozenset[str]] = {
         "नहीं", "न", "मत",
         "भी", "तो", "ही", "एक", "साथ",
     }),
+    "guj": frozenset({
+        # case markers are fused to the word, so few free function words
+        "અને", "તથા",  # "and"
+        "કે",  # "that" / "or"
+        "પણ",  # "but" / "also"
+        "તો", "જ",  # topic/"then" and emphatic particles
+        "છે", "છો", "છું", "છીએ", "હતો", "હતી", "હતું", "હતા",  # copula/auxiliary
+    }),
     "swh": frozenset({
         # associative/genitive "-a" linker, one form per noun class
         "wa", "cha", "ya", "la", "za", "pa",

@@ -438,6 +438,21 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   exhaustively (`יהוה` → `Bwana`, `אֲדֹנָי יהוה` → `Bwana Mwenyezi`, `יהוה צְבָאוֹת` →
   `Bwana Mwenye Nguvu Zote`). Two judgement calls awaiting native review: the waw as
   primary in `-ka-`/`-po-`, and the preposition as primary when absorbed into the verb.
+- `nt/guj.py` — Gujarati. Built from raw text + reasoning (no alignment data; none was
+  found) against IRVGuj (primary) and OGCB (NT only). Case markers are fused to the word,
+  so N:1 records are normal. No articles (secondary, never NEQ); `-વામાં આવ-` is one of
+  several passive strategies, not the default; possessive `પાસે` is primary to ἔχω. Every
+  conditional block is Gujarati-specific. **Draft — not yet reviewed by a native Gujarati
+  speaker, and none is currently available.** See `docs/alignment-principles-nt.guj.md`.
+- `ot/guj.py` — OT Gujarati (IRVGuj, the only Gujarati OT available, so general Gujarati
+  cannot be separated from this translation's habits). Verse-level counts plus hand-read
+  samples classified once by an AI reader. Most rules are in the base block (לֵאמֹר, אֲשֶׁר,
+  passives, oaths and Aramaic would not be reliably triggered by phenomenon detection).
+  Notable: אֵת is NEQ even when the object takes -ને; a positive oath's אִם לֹא is NEQ or
+  goes to an affirmative adverb (the one case where a negator may be NEQ). **Draft — not
+  yet tested on real alignment output.** See `docs/alignment-principles-ot.guj.md`; role
+  decisions for both testaments, with confidence, are in
+  `docs/alignment-judgement-calls.guj.md`.
 - `__init__.py` — re-exports the public API and imports all language modules to trigger
   registration.
 
@@ -463,6 +478,7 @@ compressed. Approximate token budget (all blocks assembled):
 | NT zht | ~8,284 |
 | NT hau | ~11,663 |
 | NT swh | ~7,925 |
+| NT guj | ~8,200 |
 | OT eng | ~3,031 |
 | OT por | ~3,789 |
 | OT spa | ~4,020 |
@@ -471,6 +487,7 @@ compressed. Approximate token budget (all blocks assembled):
 | OT arb | ~7,187 |
 | OT zht | ~5,211 |
 | OT swh | ~6,442 |
+| OT guj | ~7,254 |
 
 NT ind/hin/arb and all OT figures use `tiktoken` (cl100k_base) on the fully-assembled
 prompt (all conditional blocks included), matching `cost_estimate.py`'s counting method
@@ -508,7 +525,8 @@ intentionally left as headroom for a future pass rather than pushed further in o
 sitting, to keep the diff reviewable and the typo risk from hand-editing dense
 Hebrew/Arabic text low.
 
-Current languages: eng, por, spa, fra, ind, hin, arb, zht, hau (NT only), swh (NT + OT)
+Current languages: eng, por, spa, fra, ind, hin, arb, zht, hau (NT only), swh (NT + OT),
+guj (NT + OT)
 (both NT arb and
 OT arb have been reviewed by a native Arabic speaker and confirmed "very good"; both NT
 and OT zht have been rebuilt from raw text + reasoning — see
@@ -523,8 +541,9 @@ nor OT zht, nor NT hau, nor NT/OT swh, has had native-speaker review; see
 `docs/alignment-principles-nt.arb.md`,
 `docs/alignment-principles-ot.arb.md`, `docs/alignment-principles-nt.zht.md`,
 `docs/alignment-principles-ot.zht.md`, `docs/alignment-principles-nt.hau.md`, and
-`docs/alignment-principles-nt.swh.md`, and `docs/alignment-principles-ot.swh.md`).
-Planned: Chinese Simplified, Gujarati, Nepali, Tok Pisin, Bislama, Lingala.
+`docs/alignment-principles-nt.swh.md`, and `docs/alignment-principles-ot.swh.md`. NT/OT
+guj has not had native-speaker review either).
+Planned: Chinese Simplified, Nepali, Tok Pisin, Bislama, Lingala.
 
 ## LLM providers (`refine/llm.py`)
 
@@ -960,7 +979,8 @@ proclitics that never appear as standalone whitespace tokens, so a word-list sto
 has little to offer — and `stopwordsiso`'s Arabic package uses undiacritized forms
 while the AVD/ONAV corpus is fully vocalized, so naive matching would silently fail
 regardless. Revisit only alongside a diacritic-normalization pass if this becomes worth
-doing.
+doing. `guj` also has a small curated core (conjunctions, તો/જ, copula forms);
+it is intersected with `stopwordsiso`, which lacks તથા and હતો.
 
 **`ScoringConfig`** holds signal weights (w1–w5), NEQ baseline, adjacency multiplier,
 smear forced-retry threshold, deviation k, and retry threshold. Default weights: w1=0.25,

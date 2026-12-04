@@ -1,6 +1,6 @@
 """NT prompt package — registers English, Portuguese, Spanish, French,
-Indonesian, Hindi, Arabic, Traditional Chinese, Hausa, and Swahili configs
-on import."""
+Indonesian, Hindi, Arabic, Traditional Chinese, Hausa, Swahili, and Gujarati
+configs on import."""
 
 from . import eng as _eng  # noqa: F401
 from . import por as _por  # noqa: F401
@@ -12,3 +12,4 @@ from . import arb as _arb  # noqa: F401
 from . import zht as _zht  # noqa: F401
 from . import hau as _hau  # noqa: F401
 from . import swh as _swh  # noqa: F401
+from . import guj as _guj  # noqa: F401

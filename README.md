@@ -104,7 +104,7 @@ Both files are **included in this repository** under `data/sources/`. You do not
 
 ## Supported target languages
 
-Target-language prompt configs are selected by ISO 639-3 code (`target_language` in the config YAML). Most languages cover both testaments (NT/Greek and OT/Hebrew); Hausa and Swahili are NT-only:
+Target-language prompt configs are selected by ISO 639-3 code (`target_language` in the config YAML). Most languages cover both testaments (NT/Greek and OT/Hebrew); Hausa is NT-only:
 
 | Code | Language | NT (Greek) | OT (Hebrew) |
 |------|----------|:----------:|:------------:|
@@ -117,7 +117,8 @@ Target-language prompt configs are selected by ISO 639-3 code (`target_language`
 | `arb` | Arabic (native-speaker reviewed, NT and OT) | ✅ | ✅ |
 | `zht` | Traditional Chinese (Mandarin; draft, not yet native-speaker reviewed) | ✅ | ✅ |
 | `hau` | Hausa (draft, not yet native-speaker reviewed) | ✅ | — |
-| `swh` | Swahili (draft, not yet native-speaker reviewed) | ✅ | — |
+| `swh` | Swahili (draft, not yet native-speaker reviewed) | ✅ | ✅ |
+| `guj` | Gujarati (draft, not yet native-speaker reviewed) | ✅ | ✅ |
 
 An unrecognized `target_language` code falls back to the English (`eng`) prompt config automatically. See `src/text_align/refine/prompt/nt/` and `src/text_align/refine/prompt/ot/` to add a new language.
 
@@ -235,7 +236,8 @@ src/text_align/
 │   │   │   ├── arb.py   #     Arabic (auto-registered; native-speaker reviewed, "very good")
 │   │   │   ├── zht.py   #     Traditional Chinese (auto-registered; draft)
 │   │   │   ├── hau.py   #     Hausa (auto-registered; draft)
-│   │   │   └── swh.py   #     Swahili (auto-registered; draft)
+│   │   │   ├── swh.py   #     Swahili (auto-registered; draft)
+│   │   │   └── guj.py   #     Gujarati (auto-registered; draft)
 │   │   ├── ot/          #   OT (Hebrew) language configs
 │   │   │   ├── core.py  #     Registry, phenomenon detection, OT prompt assembly
 │   │   │   ├── eng.py   #     English (auto-registered)
@@ -245,7 +247,9 @@ src/text_align/
 │   │   │   ├── ind.py   #     Indonesian (auto-registered)
 │   │   │   ├── hin.py   #     Hindi (auto-registered)
 │   │   │   ├── arb.py   #     Arabic (auto-registered; native-speaker reviewed)
-│   │   │   └── zht.py   #     Traditional Chinese (auto-registered; draft)
+│   │   │   ├── zht.py   #     Traditional Chinese (auto-registered; draft)
+│   │   │   ├── swh.py   #     Swahili (auto-registered; draft)
+│   │   │   └── guj.py   #     Gujarati (auto-registered; draft)
 │   │   └── __init__.py  #   Public API re-export
 │   ├── llm.py           # Provider-agnostic LLM call layer (OpenAI / Anthropic / Google / OpenRouter / Gloo / Ollama)
 │   ├── async_batch.py   # Provider batch-API helpers (Google, OpenAI, Anthropic)
@@ -863,7 +867,7 @@ See [docs/alignment-principles-nt.md](docs/alignment-principles-nt.md) (NT/Greek
 - Mounce Reverse Interlinear guidelines reference cases
 - Automated → LLM sharpening workflow
 
-Language-specific refinements live alongside these as `docs/alignment-principles-{nt,ot}.<iso>.md` (e.g. `.fra`, `.ind`, `.hin`, `.arb`, `.zht`, `.hau`, `.swh`); the matching `refine/prompt/{nt,ot}/<iso>.py` config is distilled from them.
+Language-specific refinements live alongside these as `docs/alignment-principles-{nt,ot}.<iso>.md` (e.g. `.fra`, `.ind`, `.hin`, `.arb`, `.zht`, `.hau`, `.swh`, `.guj`); the matching `refine/prompt/{nt,ot}/<iso>.py` config is distilled from them. Gujarati also has `docs/alignment-judgement-calls.guj.md`, the role decisions a native-speaker reviewer should check first.
 
 ## Contributing
 
