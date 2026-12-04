@@ -257,7 +257,10 @@ A Greek negator should almost never be NEQ. Negators: ન, નહિ/નહી�
 - οὐ μή: one negator → οὐ and μή both primary. With a reinforcer (કદી, કદાપિ, જ): negator to οὐ, reinforcer to μή.
 - οὐκέτι/μηκέτι: "હવે … નહિ", "ફરી … નહિ": one record, all primary.
 - οὐδείς/μηδείς: કોઈ/કંઈ/"એક પણ" + negator: one record, all primary.
-- οὔτε, μηδέ: each Greek word to its own Gujarati word; a shared final negator goes with the first Greek negator.
+- οὔτε, οὐδέ, μηδέ: each Greek word to its own Gujarati word (a negator, or "nor" as અથવા/કે/તથા/વળી); a shared final negator goes with the first Greek negator.
+- οὐ/μή are NEVER linked to a connector (અને, તથા, વળી) or an emphatic particle alone (જ, તો). Nothing renders it → NEQ source.
+- Negation recast as positive ("cannot … unless" → "only if … can"): ἐὰν μή/εἰ μή → "તો જ": one record, both primary; the main clause's οὐ NEQ.
+  οὐ δύναται … ἐὰν μὴ ᾖ δεδομένον → "આપવામાં આવ્યું હોય તો જ … પામી શકે છે": source=[ἐὰν, μὴ], target=["તો","જ"] — both primary; οὐ NEQ
 - μὴ γένοιτο → "એવું ન થાઓ", "ના કદી નહિ": meta.is_idiom: true.\
 """
 

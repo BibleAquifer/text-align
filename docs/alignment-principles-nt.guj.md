@@ -357,8 +357,15 @@ IRVGuj).
   often discontiguous: one record, all words primary.
 - **οὐδείς / μηδείς** (307 verses): કોઈ (60% / 61%), કંઈ/કાંઈ/કશું (42% / 20%), એક પણ …
   with a negator (95% / 94%): one record, all primary.
-- **οὔτε … οὔτε, μηδέ**: કે, અથવા, પણ નહિ …; each Greek word to its own Gujarati word.
+- **οὔτε … οὔτε, οὐδέ, μηδέ**: કે, અથવા, પણ નહિ …; each Greek word to its own Gujarati
+  word. These words also coordinate, so અથવા, કે, તથા or વળી ("nor") can render them.
   A shared sentence-final negator goes with the first Greek negator.
+- **οὐ and μή are never linked to a connector** (અને, તથા, વળી) **or to an emphatic
+  particle on its own** (જ, તો). If nothing renders the negator, it is NEQ.
+- **Negation recast as positive** ("cannot … unless" → "only if … can"): ἐὰν μή / εἰ μή
+  → તો જ, one record with both primary; the main clause's οὐ is NEQ, because the
+  Gujarati main clause is positive. John 3:27 OGCB: આપવામાં આવ્યું હોય તો જ … પામી શકે છે
+  — ἐὰν μή → તો જ; οὐ NEQ.
 - **μὴ γένοιτο**: એવું ન થાઓ / ના, એવું ન થાય (IRVGuj), ના, કદી નહિ (OGCB): idiom,
   `meta.is_idiom: true`.
 - Rhetorical μή questions (શું …?): શું primary to μή.
