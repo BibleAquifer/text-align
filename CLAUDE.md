@@ -443,16 +443,20 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   so N:1 records are normal. No articles (secondary, never NEQ); `-વામાં આવ-` is one of
   several passive strategies, not the default; possessive `પાસે` is primary to ἔχω. Every
   conditional block is Gujarati-specific. **Draft — not yet reviewed by a native Gujarati
-  speaker, and none is currently available.** See `docs/alignment-principles-nt.guj.md`.
+  speaker, and none is currently available.** Tried on three chapters each of IRVGuj and
+  OGCB (model review only); the negator rule (no οὐ/μή → connector or lone જ/તો; ἐὰν μή →
+  તો જ with οὐ NEQ) was added afterwards and is untested. See
+  `docs/alignment-principles-nt.guj.md`.
 - `ot/guj.py` — OT Gujarati (IRVGuj, the only Gujarati OT available, so general Gujarati
   cannot be separated from this translation's habits). Verse-level counts plus hand-read
   samples classified once by an AI reader. Most rules are in the base block (לֵאמֹר, אֲשֶׁר,
   passives, oaths and Aramaic would not be reliably triggered by phenomenon detection).
   Notable: אֵת is NEQ even when the object takes -ને; a positive oath's אִם לֹא is NEQ or
-  goes to an affirmative adverb (the one case where a negator may be NEQ). **Draft — not
-  yet tested on real alignment output.** See `docs/alignment-principles-ot.guj.md`; role
-  decisions for both testaments, with confidence, are in
-  `docs/alignment-judgement-calls.guj.md`.
+  goes to an affirmative adverb (the one case where a negator may be NEQ). **Draft — tried
+  on four chapters (Genesis 22, Ruth 4, Psalm 19, Daniel 3; model review only, no seriously
+  wrong links), not native-reviewed;** the positive-oath rule was not exercised. See
+  `docs/alignment-principles-ot.guj.md`; role decisions for both testaments, with
+  confidence, are in `docs/alignment-judgement-calls.guj.md`.
 - `__init__.py` — re-exports the public API and imports all language modules to trigger
   registration.
 
@@ -478,7 +482,7 @@ compressed. Approximate token budget (all blocks assembled):
 | NT zht | ~8,284 |
 | NT hau | ~11,663 |
 | NT swh | ~7,925 |
-| NT guj | ~8,200 |
+| NT guj | ~8,501 |
 | OT eng | ~3,031 |
 | OT por | ~3,789 |
 | OT spa | ~4,020 |
