@@ -8,7 +8,8 @@ Usage:
     poetry run python scripts/nt_chapters.py --json [--chapter BBCCC]
         JSON array for GHA matrix input (<=256 entries; short chapters bundled).
         Each entry: {"id", "start", "end", "label"}.
-        Use --chapter to emit a single-entry matrix (for GHA re-run of one chapter).
+        Use --chapter to emit one entry per listed chapter (single BBCCC or a
+        comma-separated list, for GHA re-run of specific chapters).
 
     poetry run python scripts/nt_chapters.py --status --config BSB
     poetry run python scripts/nt_chapters.py --status --edition BSB --output-dir PATH
@@ -75,6 +76,26 @@ def _chapter_name(chapter_id: str) -> str:
 
 def _chapter_label(chapter_id: str, verse_count: int) -> str:
     return f"{_chapter_name(chapter_id)} ({verse_count}v)"
+
+
+def _parse_chapter_list(raw: str, chapters: list[tuple[str, int]]) -> list[str]:
+    """Parse a single chapter or a comma/space-separated list into sorted BBCCC IDs.
+
+    Duplicates are dropped. Exits with an error on malformed IDs or chapters
+    not present in the corpus.
+    """
+    known = {c for c, _ in chapters}
+    out: set[str] = set()
+    for tok in raw.replace(",", " ").split():
+        if not tok.isdigit() or len(tok) > 5:
+            raise SystemExit(f"error: invalid chapter ID {tok!r} (expected BBCCC)")
+        ch = tok.zfill(5)
+        if ch not in known:
+            raise SystemExit(f"error: chapter {ch} not found in corpus")
+        out.add(ch)
+    if not out:
+        raise SystemExit("error: --chapter given but no chapter IDs found")
+    return sorted(out)
 
 
 # ---------------------------------------------------------------------------
@@ -146,12 +167,12 @@ def cmd_json(
     Otherwise emit the full bundled NT matrix.
     """
     if single_chapter:
-        ch_id = str(single_chapter).zfill(5)
-        vc = next((v for c, v in chapters if c == ch_id), 0)
-        entries = [{"id": ch_id, "start": ch_id, "end": ch_id,
-                    "label": _chapter_label(ch_id, vc)}]
+        ch_ids = _parse_chapter_list(single_chapter, chapters)
+        counts = dict(chapters)
+        entries = [{"id": ch, "start": ch, "end": ch,
+                    "label": _chapter_label(ch, counts[ch])} for ch in ch_ids]
         print(json.dumps(entries, ensure_ascii=False))
-        print("# 1 matrix entry (single-chapter override)", file=sys.stderr)
+        print(f"# {len(entries)} matrix entries (chapter override)", file=sys.stderr)
         return
 
     if book:
@@ -222,7 +243,8 @@ def parse_args() -> argparse.Namespace:
     p.add_argument("--sources-dir", default=_SOURCES_DIR, type=Path,
                    help=f"Directory containing SBLGNT.tsv (default: {_SOURCES_DIR})")
     p.add_argument("--chapter", default=None, metavar="BBCCC",
-                   help="With --json: emit a single-entry matrix for this chapter")
+                   help="With --json: one matrix entry per chapter; a single BBCCC or a "
+                        "comma/space-separated list (e.g. 40013,41004)")
     p.add_argument("--book", default=None, metavar="BB",
                    help="With --json: emit one entry per chapter for this book (e.g. 41 for Mark)")
     return p.parse_args()

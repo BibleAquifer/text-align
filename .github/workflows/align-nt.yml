@@ -8,7 +8,7 @@ on:
         required: true
         type: string
       chapter:
-        description: Single chapter to (re-)run, e.g. 40013. Leave blank for full NT.
+        description: Chapter(s) to (re-)run - one (e.g. 40013) or a comma-separated list. Leave blank for full NT.
         required: false
         type: string
       book:
@@ -67,9 +67,11 @@ jobs:
           echo "lang=$LANG" >> "$GITHUB_OUTPUT"
       - name: Build chapter matrix
         id: matrix
+        env:
+          CHAPTERS: ${{ inputs.chapter }}
         run: |
-          if [[ -n "${{ inputs.chapter }}" ]]; then
-            MATRIX=$(poetry run python scripts/nt_chapters.py --json --chapter "${{ inputs.chapter }}")
+          if [[ -n "$CHAPTERS" ]]; then
+            MATRIX=$(poetry run python scripts/nt_chapters.py --json --chapter "$CHAPTERS")
           elif [[ -n "${{ inputs.book }}" ]]; then
             MATRIX=$(poetry run python scripts/nt_chapters.py --json --book "${{ inputs.book }}")
           else

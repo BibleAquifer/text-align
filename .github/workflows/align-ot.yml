@@ -17,7 +17,7 @@ on:
           - poetry
           - prophets
       chapter:
-        description: Single chapter to (re-)run, e.g. 01003. Leave blank for full section.
+        description: Chapter(s) to (re-)run - one (e.g. 01003) or a comma-separated list. Leave blank for full section.
         required: false
         type: string
       book:
@@ -76,9 +76,11 @@ jobs:
           echo "lang=$LANG" >> "$GITHUB_OUTPUT"
       - name: Build chapter matrix
         id: matrix
+        env:
+          CHAPTERS: ${{ inputs.chapter }}
         run: |
-          if [[ -n "${{ inputs.chapter }}" ]]; then
-            MATRIX=$(poetry run python scripts/ot_chapters.py --json --chapter "${{ inputs.chapter }}")
+          if [[ -n "$CHAPTERS" ]]; then
+            MATRIX=$(poetry run python scripts/ot_chapters.py --json --chapter "$CHAPTERS")
           elif [[ -n "${{ inputs.book }}" ]]; then
             MATRIX=$(poetry run python scripts/ot_chapters.py --json --book "${{ inputs.book }}")
           else
