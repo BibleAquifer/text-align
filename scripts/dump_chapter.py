@@ -33,7 +33,8 @@ _PUNCT = set("，。；、：？！「」『』－,.;:?!\"'()[]—-–…·“�
 def _read_tsv(path: Path, text_col: int) -> dict[str, str]:
     out: dict[str, str] = {}
     with path.open(encoding="utf-8") as f:
-        rows = csv.reader(f, delimiter="\t")
+        # QUOTE_NONE: quote marks are ordinary tokens in these TSVs, not field quoting.
+        rows = csv.reader(f, delimiter="\t", quoting=csv.QUOTE_NONE)
         next(rows, None)
         for r in rows:
             if len(r) > text_col:
