@@ -961,3 +961,5 @@
 {"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 5596, "completion_tokens": 17337}
 {"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 5727, "completion_tokens": 19663}
 {"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 5768, "completion_tokens": 24594}
+{"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 6373, "completion_tokens": 17854}
+{"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 25071, "completion_tokens": 5277}
