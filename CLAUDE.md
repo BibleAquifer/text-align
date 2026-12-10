@@ -457,6 +457,15 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   wrong links), not native-reviewed;** the positive-oath rule was not exercised. See
   `docs/alignment-principles-ot.guj.md`; role decisions for both testaments, with
   confidence, are in `docs/alignment-judgement-calls.guj.md`.
+- `nt/nep.py` — Nepali. Built from raw text + reasoning (no alignment data) against NEPULB
+  and ONCV, which are largely independent (word-level similarity 0.41). Case markers are
+  fused; negation is often inside the verb (and "stop …ing" carries μή with no negative
+  word), as are δεῖ and often "except" (-बाहेक). εἰ μή is also recast as "only" (मात्र).
+  Traps: भने is both "if" and "said"; question-final र is not καί; हो after a plural address
+  is vocative. Every conditional block is Nepali-specific; the idiom text is taken from
+  `eng.py`'s base block. **Draft — not yet run, not reviewed by a native Nepali speaker
+  (none available).** Guidelines, evidence and defensible alternatives:
+  `docs/alignment-principles-nt.nep.md`.
 - `__init__.py` — re-exports the public API and imports all language modules to trigger
   registration.
 
@@ -483,6 +492,7 @@ compressed. Approximate token budget (all blocks assembled):
 | NT hau | ~11,663 |
 | NT swh | ~7,925 |
 | NT guj | ~8,501 |
+| NT nep | ~5,027 |
 | OT eng | ~3,031 |
 | OT por | ~3,789 |
 | OT spa | ~4,020 |
@@ -530,7 +540,7 @@ sitting, to keep the diff reviewable and the typo risk from hand-editing dense
 Hebrew/Arabic text low.
 
 Current languages: eng, por, spa, fra, ind, hin, arb, zht, hau (NT only), swh (NT + OT),
-guj (NT + OT)
+guj (NT + OT), nep (NT only)
 (both NT arb and
 OT arb have been reviewed by a native Arabic speaker and confirmed "very good"; both NT
 and OT zht have been rebuilt from raw text + reasoning — see
@@ -547,7 +557,7 @@ nor OT zht, nor NT hau, nor NT/OT swh, has had native-speaker review; see
 `docs/alignment-principles-ot.zht.md`, `docs/alignment-principles-nt.hau.md`, and
 `docs/alignment-principles-nt.swh.md`, and `docs/alignment-principles-ot.swh.md`. NT/OT
 guj has not had native-speaker review either).
-Planned: Chinese Simplified, Nepali, Tok Pisin, Bislama, Lingala.
+Planned: Chinese Simplified, Tok Pisin, Bislama, Lingala.
 
 ## LLM providers (`refine/llm.py`)
 
@@ -984,7 +994,8 @@ has little to offer — and `stopwordsiso`'s Arabic package uses undiacritized f
 while the AVD/ONAV corpus is fully vocalized, so naive matching would silently fail
 regardless. Revisit only alongside a diacritic-normalization pass if this becomes worth
 doing. `guj` also has a small curated core (conjunctions, તો/જ, copula forms);
-it is intersected with `stopwordsiso`, which lacks તથા and હતો.
+it is intersected with `stopwordsiso`, which lacks તથા and હતો. `nep` has a curated core
+that is used as is, because `stopwordsiso` has no Nepali list.
 
 **`ScoringConfig`** holds signal weights (w1–w5), NEQ baseline, adjacency multiplier,
 smear forced-retry threshold, deviation k, and retry threshold. Default weights: w1=0.25,
