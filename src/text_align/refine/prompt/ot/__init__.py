@@ -10,3 +10,4 @@ from . import arb as _arb  # noqa: F401
 from . import zht as _zht  # noqa: F401
 from . import swh as _swh  # noqa: F401
 from . import guj as _guj  # noqa: F401
+from . import nep as _nep  # noqa: F401

@@ -466,6 +466,13 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   `eng.py`'s base block. **Draft — not yet run, not reviewed by a native Nepali speaker
   (none available).** Guidelines, evidence and defensible alternatives:
   `docs/alignment-principles-nt.nep.md`.
+- `ot/nep.py` — OT Nepali (NEPULB + ONCV). Verse-level counts and verses read, no alignment
+  data. Generous alignment: אֵת is NEQ (but אֵת "with" is not); the article is secondary
+  unless a Nepali demonstrative renders it; -एर verbs take the waw as secondary. Only
+  PRONOMINAL_SUFFIX and NEGATION are conditional blocks: participle and infinitive guidance
+  is in the base block, because gloss-based OT detection fires for only ~24% of verses with a
+  participle and ~3% with an infinitive construct. **Draft — not yet run, not reviewed by a
+  native Nepali speaker (none available).** See `docs/alignment-principles-ot.nep.md`.
 - `__init__.py` — re-exports the public API and imports all language modules to trigger
   registration.
 
@@ -502,6 +509,7 @@ compressed. Approximate token budget (all blocks assembled):
 | OT zht | ~5,211 |
 | OT swh | ~6,442 |
 | OT guj | ~7,254 |
+| OT nep | ~4,221 |
 
 NT ind/hin/arb and all OT figures use `tiktoken` (cl100k_base) on the fully-assembled
 prompt (all conditional blocks included), matching `cost_estimate.py`'s counting method
@@ -540,7 +548,7 @@ sitting, to keep the diff reviewable and the typo risk from hand-editing dense
 Hebrew/Arabic text low.
 
 Current languages: eng, por, spa, fra, ind, hin, arb, zht, hau (NT only), swh (NT + OT),
-guj (NT + OT), nep (NT only)
+guj (NT + OT), nep (NT + OT)
 (both NT arb and
 OT arb have been reviewed by a native Arabic speaker and confirmed "very good"; both NT
 and OT zht have been rebuilt from raw text + reasoning — see
