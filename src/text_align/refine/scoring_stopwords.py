@@ -83,6 +83,14 @@ _CORE: dict[str, frozenset[str]] = {
         "તો", "જ",  # topic/"then" and emphatic particles
         "છે", "છો", "છું", "છીએ", "હતો", "હતી", "હતું", "હતા",  # copula/auxiliary
     }),
+    "nep": frozenset({
+        # case markers and most negation are fused, so few free function words.
+        # भने/भनी/भनेर are left out: भने is also "said".
+        "र", "तथा", "अनि",  # "and"
+        "कि",  # "that" / "or"
+        "पनि", "नै", "त", "चाहिँ",  # also/emphatic/topic particles
+        "छ", "छन्", "छौ", "छु", "हो", "हुन्", "थियो", "थिए",  # copula/auxiliary
+    }),
     "swh": frozenset({
         # associative/genitive "-a" linker, one form per noun class
         "wa", "cha", "ya", "la", "za", "pa",
@@ -122,8 +130,9 @@ def stopwords_for_lang(lang_iso3: str) -> frozenset[str]:
     """Return a minimal stopword frozenset for the given ISO 639-3 code.
 
     Intersects the curated core with stopwordsiso data so only words that
-    appear in both are kept. Languages with no curated core or no package
-    coverage return an empty frozenset.
+    appear in both are kept. A curated core is used as is when the package has
+    no list for the language. Languages with no curated core return an empty
+    frozenset.
     """
     core = _CORE.get(lang_iso3, frozenset())
     iso1 = _ISO3_TO_ISO1.get(lang_iso3)
@@ -132,7 +141,8 @@ def stopwords_for_lang(lang_iso3: str) -> frozenset[str]:
         try:
             from stopwordsiso import stopwords as _sw
             pkg = frozenset(w.lower() for w in _sw(iso1))
-            return core & pkg
+            # stopwordsiso has no list for some codes (e.g. ne): use the core as is
+            return core & pkg if pkg else core
         except Exception:
             return core
     return frozenset()
