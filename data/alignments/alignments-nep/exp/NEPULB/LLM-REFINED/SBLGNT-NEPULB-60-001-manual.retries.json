@@ -1,0 +1,10 @@
+{
+  "edition": "NEPULB",
+  "chapter_id": "60001",
+  "passes": 1,
+  "retried_verses": [
+    "60001003",
+    "60001010",
+    "60001013"
+  ]
+}
