@@ -119,6 +119,7 @@ Target-language prompt configs are selected by ISO 639-3 code (`target_language`
 | `hau` | Hausa (draft, not yet native-speaker reviewed) | ✅ | — |
 | `swh` | Swahili (draft, not yet native-speaker reviewed) | ✅ | ✅ |
 | `guj` | Gujarati (draft, not yet native-speaker reviewed) | ✅ | ✅ |
+| `nep` | Nepali (draft, not yet native-speaker reviewed) | ✅ | ✅ |
 
 An unrecognized `target_language` code falls back to the English (`eng`) prompt config automatically. See `src/text_align/refine/prompt/nt/` and `src/text_align/refine/prompt/ot/` to add a new language.
 
@@ -163,7 +164,7 @@ The examples throughout this README assume the environment is already active (no
 poetry run pytest
 ```
 
-The test suite covers the cleaner (`tests/test_clean.py`) and quality scorer (`tests/test_scoring.py`). For a quick smoke test of a specific LLM provider, pass `--chapter 41003` to `refine-alignment` to limit scope to a single chapter.
+The test suite in `tests/` covers the cleaner, quality scorer, refine candidate loading, comparison, migration I/O, pipeline sync and Gloo usage log. For a quick smoke test of a specific LLM provider, pass `--chapter 41003` to `refine-alignment` to limit scope to a single chapter.
 
 ## Credentials / `.env` file
 
@@ -199,6 +200,7 @@ src/text_align/
 ├── config.py            # YAML config loading and path derivation (--config)
 ├── languages.py         # RTL_LANGUAGES registry (shared by render and compare)
 ├── strongs.py           # Strong's number normalisation
+├── pipeline_sync.py     # Token TSV split and aquifer-pipeline alignment-map updates
 ├── stopwords.py         # Shared stopword loaders (stopwordsiso + NLTK)
 ├── burrito/             # Scripture Burrito data model
 │   ├── AlignmentGroup.py
@@ -237,7 +239,8 @@ src/text_align/
 │   │   │   ├── zht.py   #     Traditional Chinese (auto-registered; draft)
 │   │   │   ├── hau.py   #     Hausa (auto-registered; draft)
 │   │   │   ├── swh.py   #     Swahili (auto-registered; draft)
-│   │   │   └── guj.py   #     Gujarati (auto-registered; draft)
+│   │   │   ├── guj.py   #     Gujarati (auto-registered; draft)
+│   │   │   └── nep.py   #     Nepali (auto-registered; draft)
 │   │   ├── ot/          #   OT (Hebrew) language configs
 │   │   │   ├── core.py  #     Registry, phenomenon detection, OT prompt assembly
 │   │   │   ├── eng.py   #     English (auto-registered)
@@ -249,13 +252,17 @@ src/text_align/
 │   │   │   ├── arb.py   #     Arabic (auto-registered; native-speaker reviewed)
 │   │   │   ├── zht.py   #     Traditional Chinese (auto-registered; draft)
 │   │   │   ├── swh.py   #     Swahili (auto-registered; draft)
-│   │   │   └── guj.py   #     Gujarati (auto-registered; draft)
+│   │   │   ├── guj.py   #     Gujarati (auto-registered; draft)
+│   │   │   └── nep.py   #     Nepali (auto-registered; draft)
 │   │   └── __init__.py  #   Public API re-export
 │   ├── llm.py           # Provider-agnostic LLM call layer (OpenAI / Anthropic / Google / OpenRouter / Gloo / Ollama)
 │   ├── async_batch.py   # Provider batch-API helpers (Google, OpenAI, Anthropic)
 │   ├── coverage.py      # Per-verse source-token coverage evaluation (legacy)
 │   ├── scoring.py       # Composite alignment quality scorer (five signals + semantic flag)
 │   ├── scoring_stopwords.py  # Per-language stopword sets for scorer
+│   ├── cost_estimate.py # Retry cost estimate for suspect verses (Gloo only)
+│   ├── gloo_usage_log.py  # Empirical Gloo token-usage log
+│   ├── util.py          # Shared CLI parsing helpers
 │   ├── semantic.py      # Semantic similarity check (sentence-transformers/LaBSE)
 │   ├── refine.py        # refine-alignment CLI
 │   ├── fetch_batch.py   # fetch-batch CLI
@@ -279,7 +286,10 @@ scripts/                 # Helper scripts (not installed entry points)
 ├── ot_chapters.py       # OT chapter matrix / status for GHA
 ├── alignment_summary.py # GHA step summary
 ├── copy-to-gha.py       # Stage data into the repo for a GHA run
-└── copy-from-gha.py     # Copy GHA results back out
+├── copy-from-gha.py     # Copy GHA results back out
+├── split-token-tsv.py   # Split a kathairo token TSV into OT and NT files
+├── update-alignment-map.py  # Add/reconcile an edition in aquifer-pipeline's alignment map
+└── sync_clear_data.ps1  # PowerShell data sync helper
 
 .claude/skills/
 └── review-alignment/    # Claude Code skill: semantic chapter review
@@ -315,8 +325,8 @@ Use `--dry-run` with `retry-alignment` to inspect which verses would be flagged 
 
 Four GitHub Actions workflows run the alignment pipeline in parallel — one job per chapter — with automatic LaBSE cache warm-up and result collection back to the repository:
 
-- **`.github/workflows/align-nt.yml`** — full NT pipeline (27 books, ~260 chapters): `refine-alignment` then a `retry-alignment` loop, per chapter batch. Inputs: `config`, `model`, `batch-mode`, `max-retry-passes`, `skip-existing`. Chapter matrix is built by `scripts/nt_chapters.py`.
-- **`.github/workflows/align-ot.yml`** — OT pipeline, split into four canonical sections to stay under the 256-job matrix limit. Required inputs: `config`, `section` (`law` / `history` / `poetry` / `prophets`). Chapter matrix is built by `scripts/ot_chapters.py --section <section>`. Section sizes: law 187ch, history 249ch, poetry 243ch, prophets 250ch.
+- **`.github/workflows/align-nt.yml`** — full NT pipeline (27 books, ~260 chapters): `refine-alignment` then a `retry-alignment` loop, per chapter batch. Inputs: `config`, `model`, `batch-mode`, `max-retry-passes`, `skip-existing`, and optional `chapter` (one `BBCCC` or a comma-separated list) / `book` scoping. Chapter matrix is built by `scripts/nt_chapters.py`.
+- **`.github/workflows/align-ot.yml`** — OT pipeline, split into four canonical sections to stay under the 256-job matrix limit. Required inputs: `config`, `section` (`law` / `history` / `poetry` / `prophets`); optional `chapter` (one or a comma-separated list) / `book`. Chapter matrix is built by `scripts/ot_chapters.py --section <section>`. Section sizes: law 187ch, history 249ch, poetry 243ch, prophets 250ch.
 - **`.github/workflows/retry-nt.yml`** — retry-only NT pass: runs `retry-alignment` (no `refine-alignment`) over the chapter JSON already committed to `main` from a prior `align-nt` run. Inputs: `config` (required), `chapter`/`book` (optional scoping), `model` (retry model override), `batch-mode`, `max-retry-passes`, `include-suspect` (boolean, default `true` — see `--include-suspect` under `retry-alignment` below).
 - **`.github/workflows/retry-ot.yml`** — retry-only OT pass, same shape as `retry-nt.yml` but scoped by `section` (required) like `align-ot.yml`.
 
@@ -326,6 +336,7 @@ Workflows can be triggered from the command line without going to github.com:
 
 ```bash
 gh workflow run align-nt.yml --field config=BSB
+gh workflow run align-nt.yml --field config=BSB --field chapter=40013,41004
 gh workflow run align-ot.yml --field config=BSB --field section=law
 gh workflow run retry-nt.yml --field config=BSB
 gh workflow run retry-ot.yml --field config=BSB --field section=law
@@ -333,10 +344,14 @@ gh workflow run retry-ot.yml --field config=BSB --field section=law
 
 Two helper scripts support a transitory data strategy for GHA runs, where only the minimum data needed for a given config is staged into this repo, the GHA run executes, and results are copied back out to the source alignments repo:
 
-- **`scripts/copy-to-gha.py --config <NAME>`** — copies all target TSVs for the config's edition from the Clear alignments repo into `data/alignments/`, and patches `alignments_root` in the config YAML to `./data/alignments`.
-- **`scripts/copy-from-gha.py --config <NAME>`** — copies the generated chapter JSON files (and viz, if present) from `data/alignments/` back to the Clear alignments repo, and restores `alignments_root` in the config YAML to `C:/git/Clear`.
+- **`scripts/copy-to-gha.py --config <NAME>`** — copies the edition's target TSVs (and any existing chapter JSON) from the Clear alignments repo into `data/alignments/`, and patches `alignments_root` in the config YAML to `./data/alignments`.
+- **`scripts/copy-from-gha.py --config <NAME>`** — copies the chapter JSON files, target TSVs (and viz, if present) from `data/alignments/` back to the Clear alignments repo, restores `alignments_root` in the config YAML, removes the staged data, and updates the edition's row in aquifer-pipeline's alignment map (`--skip-alignment-map` to opt out).
 
-> **Note:** These scripts are specific to the [Bible Aquifer](https://github.com/BibleAquifer) internal workflow and depend on paths and repositories (`C:/git/Clear/alignments-*`) that are not publicly available. They are not intended for general use.
+Both accept `--clear-root` (default `~/git/Clear-Bible`) and `--dry-run`; neither runs git or triggers a workflow.
+
+When onboarding a new edition, `scripts/split-token-tsv.py --config <NAME>` first splits the token TSV produced by aquifer-pipeline into `ot_` and `nt_` files in the Clear repo. `scripts/update-alignment-map.py --config <NAME>` runs the alignment-map update on its own.
+
+> **Note:** These scripts are specific to the [Bible Aquifer](https://github.com/BibleAquifer) internal workflow and depend on paths and repositories (`alignments-*`, `aquifer-pipeline`) that may not be publicly available. They are not intended for general use.
 
 ## CLI tools
 
@@ -376,7 +391,7 @@ refine-alignment \
   [--batch-size 5] \
   [--max-retries 2] \
   [--max-api-retries 4]          # retries on 429/503/ChunkedEncodingError with exponential backoff
-  [--temperature 1]              # sampling temperature (default: 1); explicit value
+  [--temperature 0.2]            # sampling temperature (default: 0.2); explicit value
                                  #   ensures sync and async batch calls are identical
                                  #   not applied to OpenAI reasoning models
   [--max-output-tokens 4000]     # token budget per call (default: 4000; sufficient for NT);
@@ -640,7 +655,7 @@ retry-alignment \
   [--batch-size 5] \
   [--max-retries 2] \
   [--max-api-retries 4] \
-  [--temperature 1] \
+  [--temperature 0.2] \
   [--max-output-tokens 4000] \        # overridden by retry_max_output_tokens if set in config
   [--batch-mode sync]                 # sync (default) | async
   [--jobs-dir jobs/] \
@@ -867,7 +882,7 @@ See [docs/alignment-principles-nt.md](docs/alignment-principles-nt.md) (NT/Greek
 - Mounce Reverse Interlinear guidelines reference cases
 - Automated → LLM sharpening workflow
 
-Language-specific refinements live alongside these as `docs/alignment-principles-{nt,ot}.<iso>.md` (e.g. `.fra`, `.ind`, `.hin`, `.arb`, `.zht`, `.hau`, `.swh`, `.guj`); the matching `refine/prompt/{nt,ot}/<iso>.py` config is distilled from them. Gujarati also has `docs/alignment-judgement-calls.guj.md`, the role decisions a native-speaker reviewer should check first.
+Language-specific refinements live alongside these as `docs/alignment-principles-{nt,ot}.<iso>.md` (e.g. `.fra`, `.ind`, `.hin`, `.arb`, `.zht`, `.hau`, `.swh`, `.guj`, `.nep`); the matching `refine/prompt/{nt,ot}/<iso>.py` config is distilled from them. Gujarati also has `docs/alignment-judgement-calls.guj.md`, the role decisions a native-speaker reviewer should check first.
 
 ## Contributing
 
