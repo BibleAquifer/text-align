@@ -166,7 +166,7 @@ Example: `ὁ θεὸς` → `上帝` alone — no secondary needed, no NEQ need
 The minority branch that *can* supply a target word is demonstrative/anaphoric
 reference (`這`/`那`), confirmed in the sample:
 
-- Acts 23:7 `ἐν ταύταις ταῖς ἡμέραις` ("in those days") → CUV `那時` — both editions
+- Luke 23:7 `ἐν ταύταις ταῖς ἡμέραις` ("in those days") → CUV `那時` — both editions
   agree (BOCCB2023T: `那時`).
 - Acts 25:7 `οἱ ἀπὸ Ἱεροσολύμων καταβεβηκότες Ἰουδαῖοι` ("the Jews who had come down
   from Jerusalem") → CUV `那些從耶路撒冷下來的猶太人` — both editions agree (BOCCB2023T:
@@ -187,29 +187,30 @@ kind of clause it is heading — confirmed against a 20-verse spot-check spannin
 Matthew, Mark, Luke, John, Acts, 1–2 Corinthians, and Philippians/1 Thessalonians:
 
 1. **Predicate-nominal identity "was X"** — `是` is the clear majority default.
-   Examples: Matt 14:26 `Φάντασμά ἐστιν` → `是個鬼怪`; John 4:19 `Σαμαρίτης ἦν` →
-   `是撒馬利亞人`; 1 Cor 3:16 `ναὸς θεοῦ ἐστε` → `你們是上帝的殿`.
+   Examples: Matt 14:26 `Φάντασμά ἐστιν` → `是個鬼怪`; Luke 17:16 `αὐτὸς ἦν Σαμαρίτης` →
+   `這人是撒馬利亞人`; 1 Cor 3:16 `ναὸς θεοῦ ἐστε` → `你們是上帝的殿`.
 2. **Emphatic identity `就是`** — real and not rare, and critically, **independently
    confirmed in BOTH editions at different verses**, directly refuting an earlier
-   (retracted) claim that `就是` was CUVMPS-specific: John 5:35 (`μήποτε αὐτὸς εἴη ὁ
+   (retracted) claim that `就是` was CUVMPS-specific: Luke 3:15 (`μήποτε αὐτὸς εἴη ὁ
    χριστός`, "whether he might be the Christ") → BOCCB2023T `也許約翰就是基督` (CUV uses
    plain `是` here — the *opposite* direction of the earlier retracted claim); John
    14:21 (`ἐκεῖνός ἐστιν ὁ ἀγαπῶν με`) → both editions independently use `就是` (CUV
-   `這人就是愛我的`; BOCCB2023T `就是愛我的人`); John 8:58 (`Ἐγώ εἰμι`, the divine
-   self-declaration) → both editions independently use `就是` (`我就是`); 1 Cor 3:16 →
+   `這人就是愛我的`; BOCCB2023T `就是愛我的人`); John 18:5-8 (`Ἐγώ εἰμι`, the divine
+   self-declaration) → both editions independently use `我就是` (at John 8:58 neither does —
+   CUV `就有了我`, BOCCB2023T `我就已經存在了`); 1 Cor 3:16 →
    BOCCB2023T adds `就是` (`你們就是上帝的殿`) where CUV uses plain `是`. The pattern:
    `就是` tends to appear on a fronted/marked/emphatic predicate-nominal construction in
    the Greek, but which specific instances get it is a real per-translator, per-verse
    choice — not a fixed rule, and not limited to either edition.
 3. **Comitative "was with"** — a compound verb, not bare copula + preposition. Mark
-   2:19 / John 17:5 (`ἦν ... μετ' αὐτῶν` / `ἤμην ... μεθ' ὑμῶν`) → CUV consistently uses
+   2:19 / John 16:4 (`ἦν ... μετ' αὐτῶν` / `ἤμην ... μεθ' ὑμῶν`) → CUV consistently uses
    `同在` (`同在的時候`, `我與你們同在`); BOCCB2023T consistently uses a different
    surface form for the same strategy, `在一起` (`還在一起`, `跟你們在一起`) — same
    underlying comitative-copula strategy, different lexical realization per edition.
 4. **Existential "there is/was"** — `有`. John 1:1 `ἦν ὁ λόγος` → `太初有道`; John 5:26
    (a "having life in himself" construction) similarly uses `有`.
-5. **Locative "to be at"** — `在`. Acts 4:37/5:12 (people "were" together at a place) →
-   `在...廊下`/`在一處`.
+5. **Locative "to be at"** — `在`. Acts 5:12 (people "were" together at a place) → `在所羅門的廊下`;
+   Acts 2:44 → `都在一處`.
 
 ---
 
@@ -219,10 +220,11 @@ Matthew, Mark, Luke, John, Acts, 1–2 Corinthians, and Philippians/1 Thessaloni
 sample pulled for this document performing at least four distinct roles:
 
 1. **Possessive/genitive marker** — secondary to the genitive-case Greek noun/pronoun.
-   Matt 18:23 `τῶν δούλων αὐτοῦ` → `他僕人` (with `的` between pronoun and noun in the
-   fuller form `他的僕人`, both attested depending on phrasing).
+   Matt 18:23 `τῶν δούλων αὐτοῦ` → `他僕人` (the fuller `他的僕人` is also attested,
+   e.g. Matt 8:13, depending on phrasing).
 2. **Attributive-adjective linker** — secondary to the adjective it links; seen
-   throughout (e.g. `永生的道`, `聖潔的恩典`).
+   throughout (e.g. 1 Pet 2:9 `ἔθνος ἅγιον` → CUV `聖潔的國度`, 1 Pet 2:5 `ἱεράτευμα ἅγιον` →
+   `聖潔的祭司`).
 3. **Nominalizer for substantive participles** — always secondary to the participle it
    nominalizes. Confirmed repeatedly: John 3:16-style `ὁ πιστεύων` constructions and
    Rom 12:8-style lists of substantive participles (`ὁ παρακαλῶν... ὁ μεταδιδοὺς... ὁ
@@ -323,12 +325,12 @@ control population (verses with neither) to measure the baseline idiomatic rate 
 the time** — 27.0%/20.9%, not a near-default. Reading a 20-verse sample of the CUV
 majority that does *not* get `自己` shows this isn't a rendering failure — it splits
 into a small reciprocal-construction branch (`彼此` "each other" / `自相` "mutually," a
-combined ~6.6% of the no-`自己` cases — e.g. Acts 15:39's mutual sharp disagreement, or
-a `ἐφ᾽ ἑαυτὴν` "against itself" rendered `自相紛爭`) and a much larger plain-pronoun/
+combined ~6.6% of the no-`自己` cases — e.g. Acts 15:39's mutual separation `彼此分開`, or
+Matt 12:26 `ἐφ᾽ ἑαυτὸν` "against himself" rendered `自相紛爭`) and a much larger plain-pronoun/
 no-marker branch (~93%, the rest) where a reflexive possessive or reflexive object
 simply renders as an ordinary pronoun with no distinct reflexivity marking at all —
-Mark 6:22's `τοῦ πατρὸς αὐτῆς` ("her own father") → CUV `她父親`, no `自己` needed, is
-representative; Chinese frequently doesn't need to mark reflexive possession
+Matt 9:21's `ἔλεγεν γὰρ ἐν ἑαυτῇ` ("for she said within herself") → CUV `因為她心裏說` /
+BOCCB2023T `因為她心想`, no `自己` needed, is representative; Chinese frequently doesn't need to mark reflexive possession
 explicitly when the antecedent is already the clause's subject and no ambiguity would
 result.
 
@@ -363,7 +365,7 @@ marking).
 | Strategy | CUV | BOCCB2023T |
 |---|---|---|
 | `被`-marked (exact count) | 13.7% (227) | 16.9% (280) |
-| `為...所`-marked (exact count) | 0.5% (8) | 0.3% (5) |
+| `為...所`-marked (exact regex count; **unreviewed — see note under 為...所 below, genuine rate is lower**) | 0.5% (8) | 0.3% (5) |
 | receive-construction 受/得/蒙 (corrected via 35-verse resample for `得`-particle noise) | ~9–11% | ~10–11% |
 | **unmarked / restructured active (remainder, clear majority)** | **~75–77%** | **~72–75%** |
 
@@ -383,35 +385,60 @@ underscoring that this is a real translator choice, not a fixed rule.
 
 **A genuinely new finding from this raw-text pass, now confirmed and scaled to the
 full corpus**: a classical/literary passive-marking construction, `為`+agent+`所`+verb
-(distinct from `被`), first surfaced from only 2 instances in one verse (1 Cor 4:9):
+(distinct from `被`), first surfaced from only 2 instances in one verse (2 Cor 6:9):
 `ἀγνοούμενοι` ("unknown") → CUV `不為人所知` ("not known by people"); the parallel
 clause `ἐπιγινωσκόμενοι` ("well known") → CUV `人所共知的` ("commonly known by
 people"). A full-corpus pattern search (`為` not preceded by `因` — excludes the
 unrelated conjunction `因為` "because" — followed within a few characters by `所` not
 immediately followed by `以` — excludes `所以` "therefore") finds this construction is
-**far more than a 1-verse curiosity**: ~27 genuine instances in CUV's NT and ~18 in
-BOCCB2023T's, after manually excluding several systematic false-positive categories
-that share the same character sequence but are unrelated constructions — `以為X`
-("think/consider X," not agent-marking `為`), `稱為X` ("called/named X," where `所`
-belongs to the following word by coincidence, e.g. `稱為所羅門` = "called Solomon"),
-`為X為Y` ("call/count X as Y," e.g. `稱他們為義` "count them as righteous"), and `為`
-in its ordinary "for/because of/concerning/until" senses with no following passive
-clause (`為止` "until," `為所信的福音` "for the faith [one] believes"). Representative
-genuine hits: Matt 24:45 `為主人所派` ("appointed by the master"), Rom 1:7 `為上帝所愛`
-("beloved of God"), Acts 10:22/10:35 `為猶太通國所稱讚`/`為主所悅納` ("praised by
-the whole Jewish nation" / "accepted by the Lord"), 1 Cor 8:3 `為上帝所喜悅` ("known/
-approved by God"). This construction did not surface in the earlier alignment-based
-draft at all — that pass only searched for `被`/`受`/`得`/`蒙` characters, so
-`為...所` instances were silently miscounted as "unmarked." Treat `為`+agent+`所`+verb
-as a real, moderately common marked-passive strategy alongside `被` and the
-receive-construction below — not rare, just easy to miss without a targeted search.
+**a real but small construction in CUV and absent from BOCCB2023T**. A full-corpus regex
+(the pattern above, plus an automatic exclusion list: `以為`, `稱為`, `叫為`, `名為`, `認為`, `作為`,
+`成為`, `行為`, `為何`) returns 33 CUV and 23 BOCCB2023T verses NT-wide. **Every hit was read by
+hand (2026-12-18).** This replaces the earlier "~27 genuine in CUV / ~18 in BOCCB2023T"
+figures, which came from a pattern search with a shorter manual exclusion list that did
+not name the largest false-positive category (see below) and so overcounted.
+
+*CUV — 11 genuine verses (12 instances) of 33.* Genuine agentive `為`+agent+`所`+verb: Matt
+24:45 `為主人所派`, Acts 10:22 `為猶太通國所稱讚`, Acts 10:35 `為主所悅納`, Rom 1:7 `為上帝所愛`,
+Rom 12:21 `為惡所勝`, Rom 14:18 `為上帝所喜悅，又為人所稱許` (two), 1 Cor 6:2 `為你們所審`, 2 Cor
+6:9 `不為人所知`, Gal 4:4 `為女子所生`, Eph 5:10 `為主所喜悅的事`, Phil 4:18 `為上帝所收納、所喜悅的祭物`.
+Only 5 sit in verses SBLGNT tags with a passive verb (Acts 10:22, Rom 12:21, 1 Cor 6:2, 2 Cor
+6:9, Phil 4:18), so on that population the rate is **~0.2%**, below the 0.5% regex count in
+the table above (which was measured on a different, smaller passive population and was not
+reviewed). The other six render a Greek *adjective or deponent/active form* (`ἀγαπητοῖς`
+"beloved," `εὐάρεστος` "pleasing," `δεκτός`, `γενόμενον` "born," Matt 24:45's active
+`καταστήσει`) as a Chinese passive — `為...所` is a literary way to say "X-ed by Y" regardless
+of the Greek voice. The remaining 22 CUV hits are not passive:
+- benefactive/purposive `為` "for/on behalf of" + a `所`-relative: Matt 25:34 `為你們所預備的國`
+  ("prepared *for* you"), Matt 25:41, Mark 5:19 `為你所做的事`, John 6:51, John 17:9, 1 Cor 2:9
+  `為愛他的人所預備的`, 2 Cor 1:7 `為你們所存的盼望`, Eph 3:13, Col 1:25, Phlm 10, Phlm 13, Heb 6:10;
+  Rom 15:31 `為耶路撒冷所辦的捐項`;
+- "because of/about" `為`: Acts 4:21, Acts 15:2, Acts 28:20 (`為以色列人所指望的`), 2 Cor 1:11,
+  Phil 1:27;
+- a fixed word containing `為`: Mark 7:6 `假冒為善之人所說`;
+- a different word containing `所`: Acts 7:46 `居所`, Acts 25:26 `有所陳奏`;
+- Heb 2:10 `為萬物所屬、為萬物所本` ("for whom/through whom") — not agentive.
+
+*BOCCB2023T — 0 genuine of 23.* Every hit is `為` "for/about" (`為你所行的奇事`, `為萬人所流`,
+`為基督所受的凌辱`, `為自己所犯的…悔改`), a fixed word (`為人處世`, `為所有的`), or `稱…為`
+(`稱他們為『我所愛的』`). BOCCB2023T writes the same passive sense with a bare `所`, no `為`
+(`上帝所知道的` at 1 Cor 8:3 is `上帝所認識的`; Rom 14:18 is `得到上帝的喜悅`), which this regex does
+not capture and which was not counted. The Simplified editions (CUVS, BOCCB2023S) give the
+same verse list and the same 11 / 0 result, as expected for the same translations.
+
+**Treat `為`+agent+`所`+verb as a real but rare literary passive in CUV (~11 verses NT-wide)
+and effectively absent from BOCCB2023T**; the earlier "moderately common" framing does not
+hold. Before marking `為` as passive, check whether it means "by" (the agent follows `為`, the
+patient is the clause's subject) or "for" (a beneficiary or purpose). (The earlier alignment-
+based draft only searched `被`/`受`/`得`/`蒙`, so these rare genuine cases were counted as
+"unmarked" there.)
 
 **`受`/`得`/`蒙` receive-construction** — full-corpus-confirmed as a real, second-tier
 minority strategy (~9–11% of all passive-tagged verses, see table above), correcting
 both the original 25-verse sample (which found only 1 clear instance and called it
 "genuinely rare") and the earlier nine-verse spot-check's opposite over-generalization
-from baptism-specific examples. Genuine hits from the 35-verse resample: Matt 26:75-style
-`ἐβαπτίζοντο`/`ἐβαπτίσθη` → `受...洗` (baptism, confirmed in both editions); John 8:33
+from baptism-specific examples. Genuine hits from the 35-verse resample: Matt 3:6/3:16
+`ἐβαπτίζοντο`/`βαπτισθείς` → `受他的洗`/`受了洗` (baptism, both editions); John 7:47
 `πεπλάνησθε` ("you are deceived") → CUV `你們也受了迷惑`; Mark 10:38-39
 `βαπτίζομαι`/`βαπτισθῆναι` → CUV `我所受的洗，你們能受嗎`; Luke 16:25's
 `ὀδυνᾶσαι`/`παρακαλεῖται` in the same verse → CUV `也受過苦...如今他在這裏得安慰，你倒
@@ -434,7 +461,7 @@ unmarked `稱為神的`; Rom 10:10 `πιστεύεται` "believes/is believed"
 a real live option for either editor, but which specific verses get it remains a
 per-translator choice, not predictable from the Greek voice morphology alone.
 
-**A reflexive/self-directed conversion, also new to this pass**: 2 Pet 2:12
+**A reflexive/self-directed conversion, also new to this pass**: Jude 10
 `φθείρονται` ("are destroyed/corrupted") → CUV `敗壞了自己` ("ruin themselves") —
 Greek passive recast as an active verb with a reflexive object, a fourth distinct
 restructuring strategy alongside unmarked/`為...所`/`受`-construction.
@@ -499,7 +526,7 @@ complement pattern.
 Like Indonesian, Mandarin subject-pronoun use is discourse-driven, not
 grammar-driven — visible throughout every sample pulled for this document. A pronoun
 tends to be supplied when a clause introduces or re-establishes a subject/topic, and
-dropped when a coordinate clause continues the same topic. Example: Acts 4:5's `ἦσαν
+dropped when a coordinate clause continues the same topic. Example: Acts 5:12's `ἦσαν
 ὁμοθυμαδὸν ἅπαντες ἐν τῇ Στοᾷ Σολομῶντος` → CUV `他們都同心合意地在所羅門的廊下` (subject
 supplied once, continuing from the prior clause's established topic).
 
@@ -549,8 +576,8 @@ reduce to a token filter the way the other sections' constructions did.
 ## LOCATIVE POSTPOSITIONS (裏/上/中/內) **[zht]**
 
 Mandarin places location words *after* the noun they modify (postpositional), unlike
-Greek's prepositions. Confirmed throughout every sample: Acts 22:24 `ἐπὶ τὰς σκάλας`
-("to the barracks/steps") → CUV `到了臺階上`; Mark 1:5 `ἐν τῷ Ἰορδάνῃ ποταμῷ` → `在約旦
+Greek's prepositions. Confirmed throughout every sample: Acts 21:35 `ἐπὶ τοὺς ἀναβαθμούς`
+("to the steps") → CUV `到了臺階上`; Mark 1:5 `ἐν τῷ Ἰορδάνῃ ποταμῷ` → `在約旦
 河裏`. **Orthographic note, full-corpus-verified, categorical, zero exceptions**: CUV
 uses `裏` 1,755 times and `裡` 0 times across the whole NT; BOCCB2023T uses `裡` 1,340
 times and `裏` 0 times — matching the same 着/著 pattern under ASPECT PARTICLES, a
@@ -581,7 +608,7 @@ Example: Matt 1:11 `ἐπὶ τῆς μετοικεσίας Βαβυλῶνος`
 CUV `百姓被遷到巴比倫的時候` (note: this example also shows a genuine `被`-marked
 passive — `被遷到`, "were moved to" — inside the same clause, a useful reminder that
 `被` does occur, just not as the default). Example: Matt 6:29 `ἐν πάσῃ τῇ δόξῃ αὐτοῦ`
-("in all his glory") → CUV `他極榮華的時候`.
+("in all his glory") → CUV `所羅門極榮華的時候`.
 
 ---
 
@@ -622,7 +649,7 @@ passive — `被遷到`, "were moved to" — inside the same clause, a useful re
   35-verse hand-resample to correct for `得`'s noise as a verb-complement particle. Real
   percentages now replace "roughly 19 of ~30, unquantified": unmarked/restructured-
   active ~75–77% (CUV) / ~72–75% (BOCCB2023T), `被` 13.7%/16.9%, receive-construction
-  ~9–11% both editions, `為...所` 0.5%/0.3%. See PASSIVE VOICE above.
+  ~9–11% both editions, `為...所` 0.5%/0.3% by regex (hand review: ~0.2% / 0% — see below). See PASSIVE VOICE above.
 - **BA-construction disambiguation — resolved at full-corpus scale.** Token-level
   filtering (standalone `將`/`把` tokens only, excluding fused adverbial/lexicalized
   compounds) plus a next-token NP-check confirms the construction is clean in both
@@ -632,10 +659,10 @@ passive — `被遷到`, "were moved to" — inside the same clause, a useful re
   every individual instance, only spot-checked for the `將`+`被` subset (all 27 read
   directly) — the ~2% CUV/BOCCB2023T tail flagged as possibly-verb-initial was not
   individually reclassified.
-- **`為...所` passive construction — resolved, folded into the full-corpus passive-voice
-  pass below.** ~27 genuine CUV / ~18 genuine BOCCB2023T raw pattern-search instances,
-  0.5%/0.3% when conditioned specifically on verses containing a Greek passive-tagged
-  verb (see PASSIVE VOICE above) — confirming it as real but the smallest of the four
-  marked/unmarked strategies, not a fluke.
+- **`為...所` passive construction — resolved by hand review (2026-12-18).** The earlier
+  "~27 CUV / ~18 BOCCB2023T genuine" figures were overcounts. Reading all 33 CUV and 23
+  BOCCB2023T regex hits found 11 genuine CUV verses (5 in passive-tagged verses, ~0.2%) and
+  0 in BOCCB2023T; most hits are benefactive `為` "for X". Real but rare in CUV, absent in
+  BOCCB2023T. See PASSIVE VOICE above. One reader, no native review.
 - **Native-speaker/Mandarin-linguist review** — no native-speaker review has happened
   yet for any finding in this document.
