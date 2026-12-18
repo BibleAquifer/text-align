@@ -211,6 +211,15 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   fully separate config (not derived from this one) and
   will get its own doc/code once real Simplified target data is available — see
   `docs/alignment-principles-nt.zht.md`.
+- `nt/zhs.py` — Simplified Chinese (Mandarin). Separate config from `zht`, distilled from
+  `docs/alignment-principles-nt.zhs.md`; examples were converted and string-verified against
+  CUVS (the 神 edition, primary) and BOCCB2023S (上帝), and the counts re-measured on the
+  Simplified files — no alignment data used. Differences from zht: the God word is
+  edition-dependent; `着` in both editions; standalone `将` is often the future auxiliary, not
+  disposal (~12% CUVS, ~50% BOCCB2023S — the prompt says to look at what follows); `为...所`
+  is rare (0.2% CUVS, 0% BOCCB2023S; most regex hits are benefactive `为` "for"), not
+  "moderately common"; pro-drop rate ~79% hand-read (zht ~94%). All hand-classified counts
+  are one reader's judgment. **Draft — not native-reviewed (none available); not yet run.**
 - `nt/hau.py` — Hausa (Chadic, Afroasiatic). Built entirely from raw text +
   reasoning (OHCB target TSV joined to SBLGNT, full-corpus or large-random-sample
   checks per construction) after an existing UBS manual alignment
@@ -496,6 +505,7 @@ compressed. Approximate token budget (all blocks assembled):
 | NT hin | ~8,095 |
 | NT arb | ~15,958 |
 | NT zht | ~8,284 |
+| NT zhs | ~9,174 |
 | NT hau | ~11,663 |
 | NT swh | ~7,925 |
 | NT guj | ~8,501 |
@@ -547,7 +557,7 @@ intentionally left as headroom for a future pass rather than pushed further in o
 sitting, to keep the diff reviewable and the typo risk from hand-editing dense
 Hebrew/Arabic text low.
 
-Current languages: eng, por, spa, fra, ind, hin, arb, zht, hau (NT only), swh (NT + OT),
+Current languages: eng, por, spa, fra, ind, hin, arb, zht, zhs (NT only), hau (NT only), swh (NT + OT),
 guj (NT + OT), nep (NT + OT)
 (both NT arb and
 OT arb have been reviewed by a native Arabic speaker and confirmed "very good"; both NT
@@ -565,7 +575,7 @@ nor OT zht, nor NT hau, nor NT/OT swh, has had native-speaker review; see
 `docs/alignment-principles-ot.zht.md`, `docs/alignment-principles-nt.hau.md`, and
 `docs/alignment-principles-nt.swh.md`, and `docs/alignment-principles-ot.swh.md`. NT/OT
 guj has not had native-speaker review either).
-Planned: Chinese Simplified, Tok Pisin, Bislama, Lingala.
+Planned: Tok Pisin, Bislama, Lingala.
 
 ## LLM providers (`refine/llm.py`)
 
