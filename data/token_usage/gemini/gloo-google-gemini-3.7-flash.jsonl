@@ -989,3 +989,7 @@
 {"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 7726, "completion_tokens": 23739}
 {"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 34945, "completion_tokens": 8466}
 {"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 5627, "completion_tokens": 11323}
+{"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 8931, "completion_tokens": 17785}
+{"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 7080, "completion_tokens": 16941}
+{"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 9870, "completion_tokens": 30013}
+{"model": "gloo-google-gemini-3.7-flash", "prompt_tokens": 7018, "completion_tokens": 14914}
