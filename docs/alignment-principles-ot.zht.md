@@ -204,8 +204,13 @@ verb token in a passive-capable stem (Niphal/Pual/Hophal, `morph[1]` in `N`/`P`/
 full-corpus passive pass used) was matched to CUV/BOCCB2023T verse text and scanned for
 `被` and the `為...所` pattern, with a 35-verse hand-resample of the unmarked-looking
 bucket to correct for `得`'s noise as an ordinary particle (same method as the NT doc's
-passive-voice upgrade). **Unmarked/restructured-active remains the majority but by a
-smaller margin than the raw counts suggest** (~67%, corrected — see below):
+passive-voice upgrade). **Corrected 2026-12-18:** the receive-construction share was
+overstated (the original "~20%, higher than NT" came from an 8/35 sample), so the
+unmarked/restructured-active share is ~80–82%, not ~67% — see below. The corrected
+figures were re-measured for the Simplified edition (`alignment-principles-ot.zhs.md`);
+the verse pools are identical in the Traditional texts (same translations; the
+`受`/`蒙`/`得`, `被` and `為...所` counts below were re-run on CUV/BOCCB2023T and match
+exactly), so that hand-resample applies here unchanged.
 
 **Unmarked — the majority default**, for two distinct reasons:
 - Inherently non-agentive positional/stative verbs need no marking at all: Gen 24:13
@@ -226,40 +231,66 @@ instance in the original 20-verse sample described capture, destruction, burning
 exile — real evidence for the adversative-connotation pattern, not just a theoretical
 claim.
 
-**`為...所` — real but the rarest clean strategy (0.7% CUV / 0.4% BOCCB2023T)**, exact
-full-corpus counts, matching the NT doc's finding that this is the smallest of the
-marked strategies. A related, rarer variant surfaced in this pass: bare `為`+agent+verb
-with no `所` at all (Jer 33:7 `וְנִבְנֽוּ` "it will be rebuilt" → CUV `這城必為耶和華
-建造` "this city will be rebuilt BY the LORD") — an agent-marking strategy without the
-nominalizing `所`, distinct from both `為...所` and plain `被`.
+**`為...所` — real but rare: 13 of 4,062 CUV passive-verb verses (0.3%), 1 of 4,087
+BOCCB2023T (0.02%)** (corrected 2026-12-18; the earlier 0.7%/0.4% were raw regex hit
+counts). All 31 CUV and 16 BOCCB2023T regex hits were read in context. Genuine agentive
+`為`+agent+`所`+verb (agent follows `為`, patient is the subject): CUV Deut 1:13
+`為眾人所認識`, 1 Sam 13:4 `為非利士人所憎惡`, Ps 48:2 `為全地所喜悅`, Prov 3:32/16:5
+`為耶和華所憎惡`, Prov 13:19 `為愚昧人所憎惡`, Prov 16:12 `為王所憎惡`, Prov 22:2
+`為耶和華所造`, Prov 31:23 `為眾人所認識`, Isa 22:3 `為弓箭手所捆綁`, Ezek 36:4,
+Hos 5:3 `為我所知`, Hos 10:10 `為兩樣的罪所纏`; BOCCB2023T Gen 21:3 `為撒拉所生`. The
+other 18 CUV and 15 BOCCB2023T hits are not passive: benefactive/purposive `為` "for"
+before a `所`-relative (Judg 2:10 `為以色列人所行的事` "done *for* Israel", 1 Kgs 11:38
+`為大衛所立`, Ps 31:19 `為他們所積存的`, Ezra 8:25, Num 7:84/88, and in BOCCB2023T
+Ps 107:8/15/21/31 `為世人所行的奇事`, Ps 139:16 `為我所定的年日`), "because of" (2 Chr
+15:15 `為所起的誓`), fixed words (`為聖所`, `為所有`, `為避所`, `為所欲為`) or a purpose
+clause (Isa 13:3). Rule: only treat `為` as a passive marker when it means "by". Not
+every genuine hit renders the Hebrew passive verb itself (Ps 48:2, Hos 5:3 do not).
+
+**The "bare `為`+agent+verb" variant reported earlier is withdrawn.** It cited Jer 33:7
+`וְנִבְנֽוּ` → `這城必為耶和華建造` as "rebuilt BY the LORD". That quote is Jer 31:38
+`וְנִבְנְתָה הָעִיר לַיהוָה`, where `לַיהוָה` is "for/to the LORD" and `為` is benefactive
+("built *for* the LORD"). No genuine example of an agent-marking bare `為` has been found.
 
 **`所`-nominalizer**, present but not `被`/`受`-marked: Judg 20:48 `הַנִּמְצָא`
 ("[that/those] found") → CUV `所遇見的` (`所...的` framing the passive-oriented sense,
 the same construction found in the NT doc's 1 Cor 4:9 example).
 
-**`受`/`得`/`蒙` receive-construction — resolved: a real full-corpus rate, genuinely
-HIGHER than NT's, not lower.** The original 20-verse sample's "zero instances, unlike
-NT's one" finding was simply too small a sample — a 35-verse resample of the
-unmarked-looking bucket found 8/35 (22.9%) genuine receive-construction hits in CUV
-(受了割禮 "received circumcision," 蒙福 "were blessed," 得存留/得逃脫 "got to
-remain/escape," 得建立/得脫離 "got established/delivered"), correcting to an estimated
-**~20% of all passive-tagged verses** — well above NT's ~9-11%. The same 35 verses read
-in BOCCB2023T show marking (受/得/蒙/被/為...所 combined) in 10/35 (28.6%), slightly
-higher than CUV's rate on the identical verse set — consistent with the NT doc's
-finding that BOCCB2023T tends to mark passive voice somewhat more explicitly than CUV.
-This directly answers the open question from the earlier draft: the apparent OT/NT
-difference was sample variance, not a genuine typological gap — if anything OT CUV uses
-receive-construction *more* than NT CUV does.
+**`受`/`得`/`蒙` receive-construction — a real but small minority, ~5–6% (corrected
+2026-12-18; the earlier "~20%, genuinely HIGHER than NT" did not hold).** The earlier
+figure came from an 8/35 draw from the whole non-`被` bucket (95% interval roughly
+12–39%) and cannot be right: the characters `受`/`蒙`/`得` appear at all in only about
+16% of passive-verb verses (648 of 4,062 CUV; 627 of 4,087 BOCCB2023T), so a ~20% genuine
+rate is impossible. Re-measured by drawing 35 verses (fixed seeds) from each pool and
+classifying each (receive-construction rendering a Hebrew passive verb, or unrelated:
+`享受`/`承受`, `免得`, `以弗得`, `得罪`, `嚇得`, `不得不`, a noun like `受膏者`, a different
+verb in the verse):
 
-**Corrected full-corpus picture** (CUV): unmarked/restructured-active ~67%, `被` 12.5%,
-receive-construction (受/得/蒙) ~20%, `為...所` 0.7% — the unmarked share is smaller
-than the raw "neither 被 nor 為所" bucket (86.9%) suggested, since that raw bucket still
-contained the uncorrected 受/得/蒙 instances.
+| Pool (passive-verb verses) | Edition | Pool | Genuine in 35 | Est. % of passive verses |
+|---|---|---|---|---|
+| `受`/`蒙`, no `被`/`為所` | CUV | 237 | 22 (63%) | ~3.7% |
+| `得`, no `被`/`受`/`蒙`/`為所` | CUV | 334 | 7 (20%) | ~1.6% |
+| `受`/`蒙`, no `被`/`為所` | BOCCB2023T | 256 | 20 (57%) | ~3.6% |
+| `得`, no `被`/`受`/`蒙`/`為所` | BOCCB2023T | 276 | 12 (34%) | ~2.3% |
+| **total** | **CUV / BOCCB2023T** | | | **~5.3% (3.5–7.4%) / ~5.9% (4.0–7.9%)** |
+
+Genuine examples: `受割禮` (Gen 17:11), `蒙赦免` (Lev 4:20), `受咒詛` (Num 22:6), `蒙福` (Ps
+112:2), `蒙羞` (Isa 45:16), `蒙引導` (Isa 55:12), `得榮耀` (Exod 14:4, Ezek 28:22),
+`得幫助` (Ps 28:7), `得建立` (Mal 3:15); BOCCB2023T more often writes `得到`/`獲得`
+(`得到赦免` Lev 5:16/19:22). This means OT CUV uses receive-construction *less* than NT
+CUV (~12%), not more. Pool counts are identical to the Simplified texts, and the hand
+classification was done on the Simplified text of the same verses; one reader, one
+sample per pool, verse-level. Borderline calls counted genuine: Gen 17:17 `得孩子`, Josh
+24:33 `所得`.
+
+**Corrected full-corpus picture**: unmarked/restructured-active ~82% (CUV) / ~80%
+(BOCCB2023T), `被` 12.5% / 13.8%, receive-construction ~5.3% / ~5.9%, `為...所` 0.3% /
+0.02%.
 
 **Revised guidance**: as with NT, do not assume any particular marking strategy. `被` is
 genuinely well-attested in OT narrative — check whether the event described is a
 notable/adversative one (capture, destruction, exile) before assuming it will be
-unmarked. `受`/`得`/`蒙` is likewise a real, non-trivial option — check the actual verb,
+unmarked. `受`/`得`/`蒙` is a real but small option — check the actual verb,
 not just morphology, and remember `得` specifically is heavily confounded with its
 ordinary non-passive use as a verb-complement particle.
 
@@ -441,14 +472,11 @@ data" as meaningless for negation — the true correspondence rate is close to u
   See INFINITIVAL CONSTRUCTIONS above. Remaining gap: 35 verses is not a full-corpus
   count, and the relative proportion of each infinitive-construct sub-case (how often
   purpose gets an explicit marker vs. not, for instance) wasn't tallied precisely.
-- **`受`/`得`/`蒙` receive-construction rate in OT — resolved, and the finding
-  reversed.** A full-corpus check (4,100 verses with a niphal/pual/hophal verb) plus a
-  35-verse hand-resample found ~20% of all OT passive-tagged verses use receive-
-  construction in CUV — genuinely HIGHER than NT's ~9-11%, not lower or absent as the
-  20-verse sample's "zero instances" suggested. That original finding was simply sample
-  variance from too small a sample size, not a real OT/NT typological difference. See
-  PASSIVE VOICE above for the full corrected picture (unmarked ~67%, `被` 12.5%,
-  receive-construction ~20%, `為...所` 0.7%).
+- **`受`/`得`/`蒙` receive-construction rate in OT — corrected 2026-12-18.** The earlier
+  "~20%, higher than NT" was an 8/35 sample artifact; a four-pool hand-resample puts it at
+  ~5–6% (CUV ~5.3%, BOCCB2023T ~5.9%), unmarked ~80–82%, `被` 12.5%/13.8%, `為...所`
+  0.3%/0.02% (agentive hits only). See PASSIVE VOICE above. Open: a second reader for
+  the resamples.
 - **The true headless-substantive-participle question carried over from the retracted
   draft** — now largely moot, since this rebuild found substantive participles DO take
   的 regularly regardless of whether a head noun is present or bare-nominalized; the

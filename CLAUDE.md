@@ -412,10 +412,13 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   (which had zero `被`). A `所`-nominalizer strategy appears here too, matching the NT
   doc's finding. **Passive voice re-verified 2026-09-23 at full-corpus scale**
   (every WLCM niphal/pual/hophal verb, 5,024 tokens / 4,100 verses, same method as the
-  NT doc): unmarked ~67%, `被` 12.5%, `為...所` 0.7% (all exact counts), and — the
-  headline reversal — `受`/`得`/`蒙` receive-construction is ~20%, genuinely *higher*
-  than NT's ~9-11%, not the near-absent minority a 20-verse sample had suggested (that
-  finding was simply too small a sample, not a real OT/NT difference). **Infinitival
+  NT doc): `被` 12.5% (exact count). **Corrected 2026-12-18:** the original "~20%
+  receive-construction, higher than NT, unmarked ~67%" came from an 8/35 sample and is
+  impossible given the raw character counts; a four-pool hand-resample gives
+  receive-construction ~5-6%, unmarked ~80-82%, and the `為...所` regex hits (0.7%) were
+  mostly benefactive `為` "for X" — only ~13 CUV verses (0.3%) are genuine agentive
+  passives; the "bare `為`+agent" variant (Jer 33:7) was a miscitation of Jer 31:38 and
+  is withdrawn. **Infinitival
   constructions independently re-verified the same day** with a 35-verse sample,
   overturning the inherited "plain verb, no marker" assumption for infinitive
   absolute — it consistently takes a modal/intensifying adverb (必/必要/總要/大大),

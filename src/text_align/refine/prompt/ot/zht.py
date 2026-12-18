@@ -56,17 +56,20 @@ where they transfer, with real OT-specific findings where they don't:
                 dedicated PASSIVE conditional, matching `ot/arb.py`'s approach):
                 full-corpus-quantified against every WLCM niphal/pual/hophal verb
                 (5,024 tokens / 4,100 verses). Unmarked/restructured-active is still
-                the majority but by a smaller margin than the raw counts suggest
-                (~67%, corrected). `被` is real and NOT rare (12.5% exact count) — it
+                the clear majority (~80-82%, corrected 2026-12-18; an earlier ~67% rested
+                on an overstated receive-construction rate). `被` is real and NOT rare (12.5% exact count) — it
                 clustered specifically around violent/adversative events (capture,
                 destruction, burning, exile), a cleaner confirmation of the
                 adversative-connotation theory than the NT sample gave. `受`/`得`/`蒙`
-                receive-construction is real and, after correcting for sample-size
-                noise, genuinely HIGHER in OT than NT — ~20% vs. NT's ~9-11% —
-                reversing the earlier 20-verse sample's "zero instances" finding, which
-                was simply too small a sample. A `所`-nominalizer strategy also
-                appears (0.7%), matching the NT doc's `為...所`/`所...的` finding, plus
-                a related bare `為`+agent+verb variant with no `所` at all.
+                receive-construction is real but small, ~5-6% (3.5-8%) after a
+                hand-resample of the `受`/`蒙`/`得` verses (35 per pool); the earlier
+                "~20%, HIGHER than NT" came from an 8/35 sample and is impossible
+                given that those characters appear at all in only ~16% of passive-verb
+                verses. The `為...所` agentive passive is rare — 13 of 4,062 CUV
+                passive-verb verses (0.3%); most `為...所` strings are benefactive `為`
+                "for X" (`為以色列人所行的事`), not passive. The earlier "bare
+                `為`+agent+verb variant" (Jer 33:7) was a miscitation of Jer 31:38,
+                where `為耶和華` means "for the LORD", and is not a strategy.
   PRONOMINAL_SUFFIX_BLOCK — REVERSED from the earlier draft: explicit Chinese pronoun
                 marking (的+pronoun for noun hosts, bare pronoun for verb/preposition-
                 governed objects) is confirmed the MAJORITY outcome in a 14-verse
@@ -192,17 +195,17 @@ Hebrew has no overt copula in present-tense nominal/verbless clauses (subject an
 When Hebrew uses הָיָה ("to be," for past/future/emphatic contexts), it aligns normally, same COPULA STRATEGIES splits as NT Chinese (existential 有, identity 是, locative 在).
 
 ## PASSIVE VOICE
-Do not assume any particular marking strategy for a Hebrew passive-stem verb (Niphal, Pual, Hofal). Unmarked/restructured-active is the majority (~67% of passive-tagged verbs, full-corpus-checked) but by a smaller margin than a raw character search suggests: either an inherently non-agentive positional/stative verb needing no marking, e.g. נִצָּב "standing" → 站, or the clause recast fully active with a generic/implied agent, e.g. יֵאָכֵל "it will be eaten" → 要...吃.
+Do not assume any particular marking strategy for a Hebrew passive-stem verb (Niphal, Pual, Hofal). Unmarked/restructured-active is the majority (~80-82% of passive-tagged verbs, full-corpus-checked and hand-corrected): either an inherently non-agentive positional/stative verb needing no marking, e.g. נִצָּב "standing" → 站, or the clause recast fully active with a generic/implied agent, e.g. יֵאָכֵל "it will be eaten" → 要...吃.
 被 is real and NOT rare (~12.5%) — it clustered specifically around violent/adversative events (capture, destruction, burning, exile) in every sampled instance, a clean confirmation of Mandarin 被's known adversative connotation. Do not assume it by default, but do not treat it as absent either — check whether the event is a notable/adversative one.
   נִּלְכָּד (caught) + יִשָּׂרֵף (he will be burned) → "被取的人...必被火焚燒": 被 secondary to each verb
   תִּבָּקַע (broken into) → "城被攻破": 被 secondary
   נִשְׁבָּה (taken captive) → "被擄去了": 被 secondary
-受/得/蒙 receive-construction is real and NOT rare (~20%, higher than NT's rate — check the actual verb, don't assume OT skips this strategy). CAUTION: 得 alone is also the ordinary verb-complement particle with no passive sense at all — check the clause.
+受/得/蒙 receive-construction is real but a small minority (~5-6% of passive-tagged verbs — check the actual verb; most 受/得/蒙 in a verse are unrelated words such as 享受/免得/得罪/以弗得). CAUTION: 得 alone is also the ordinary verb-complement particle with no passive sense at all — check the clause.
   נָצַל (be delivered, Niphal) → "得逃脫": 得 secondary
   מוּל (he will be circumcised, Niphal) → "要受割禮": 受 secondary
-A 所-nominalizer strategy also occurs (~0.7%), framing the passive-oriented sense (secondary to the verb it frames, same pattern as the temporal/participle 所...的 construction), plus a related bare 為+agent+verb variant with no 所 at all.
+A 所-nominalizer strategy also occurs, framing the passive-oriented sense (secondary to the verb it frames, same pattern as the temporal/participle 所...的 construction). The literary 為+agent+所+verb passive is rare (~0.3%): CAUTION, most 為...所 strings are benefactive 為 "for X" with a 所-relative (為以色列人所行的事 "done for Israel", 為他們所積存的 "stored up for them"), not a passive. Treat 為 as a passive marker only when it means "by" (the agent follows 為 and the patient is the subject). Do not treat bare 為+agent as an agent marker: 這城必為耶和華建造 means "built for the LORD".
   הַנִּמְצָא ("[that] found") → "所遇見的": 所, 的 secondary
-  וְנִבְנֽוּ ("it will be rebuilt," agent supplied without 所) → "這城必為耶和華建造": 為 secondary, marking the agent
+  נוֹדָע ("is known," Niphal) → "為眾人所認識" ("known by all"): 認識 primary; 為, 眾人 (agent), 所 secondary
 Check the actual target text — unmarked is the most likely outcome but far from the only real option.
 
 ## CONJUNCTIONS AND PARTICLES
