@@ -427,6 +427,13 @@ The directory has two testament subdirectories (`nt/`, `ot/`) plus shared infras
   temporal has three coexisting strategies 的時候/後/一...就; some lexicalized as plain
   nouns). **Draft — not yet reviewed by a native Mandarin speaker.**
   Distilled from `docs/alignment-principles-ot.zht.md`.
+- `ot/zhs.py` — OT Simplified Chinese (CUVS + BOCCB2023S). Distilled from
+  `docs/alignment-principles-ot.zhs.md`; converted from `ot/zht.py` with every example
+  re-verified in the Simplified/WLCM text, plus zhs-measured figures: God word is
+  edition-dependent (神/上帝); passive receive-construction ~5-6% and unmarked ~80-82%;
+  `为...所` rare (13 CUVS verses; most hits benefactive `为` "for X"); infinitive absolute
+  enriched for an adverb but not categorical; construct chains, participles, suffixes,
+  negation inherited from zht (not re-sampled). **Draft — not yet run, not native-reviewed.**
 - `ot/swh.py` — OT Swahili (ONEN). **Draft — not yet run, not reviewed by a native
   Swahili speaker.** Built from raw text + reasoning (no alignment data), then counted at
   verse level (WLCM joined to ONEN/ONMM/SRUV06; regex proxies, not token-level alignment) —
@@ -520,6 +527,7 @@ compressed. Approximate token budget (all blocks assembled):
 | OT ind | ~5,254 |
 | OT arb | ~7,187 |
 | OT zht | ~5,211 |
+| OT zhs | ~5,536 |
 | OT swh | ~6,442 |
 | OT guj | ~7,254 |
 | OT nep | ~4,221 |
@@ -560,7 +568,7 @@ intentionally left as headroom for a future pass rather than pushed further in o
 sitting, to keep the diff reviewable and the typo risk from hand-editing dense
 Hebrew/Arabic text low.
 
-Current languages: eng, por, spa, fra, ind, hin, arb, zht, zhs (NT only), hau (NT only), swh (NT + OT),
+Current languages: eng, por, spa, fra, ind, hin, arb, zht, zhs (NT + OT), hau (NT only), swh (NT + OT),
 guj (NT + OT), nep (NT + OT)
 (both NT arb and
 OT arb have been reviewed by a native Arabic speaker and confirmed "very good"; both NT
