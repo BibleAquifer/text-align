@@ -10,7 +10,7 @@ has been rewritten around the re-measured figures** for articles, `将`/`把`, r
 `自己`, and passive voice; any counts quoted in passing in other
 sections are still zht's and are labelled as such. Pro-drop was re-sampled
 (two 40-verse samples, one reader), `将`/`把` hand-read, and the `得`/`受`/`蒙` receive-construction
-hand-resampled for CUVS (BOCCB2023S not resampled). Example verse attribution was checked and
+hand-resampled for both editions. Example verse attribution was checked and
 about a dozen inherited citations corrected. Not reviewed by a native Mandarin speaker.
 
 Guidelines used by `refine-alignment` when aligning Bible translations into Simplified
@@ -152,16 +152,15 @@ and 597 in BOCCB2023S. `为...所` pattern verse counts across the whole NT: 33 
 23 BOCCB2023S. This is a regex with an automatic exclusion list (`以为`/`称为`/`叫为`/
 `名为`/`认为`/`作为`/`成为`/`行为`/`为何`, no `因为`, no `为止`, no `所以`), **not** the manual
 false-positive review the zht ~27/~18 figures had, so the two are not strictly
-comparable. The `受`/`蒙`/`得` rows are raw character presence; a CUVS-only 35-verse
-hand-resample per pool (see PASSIVE VOICE) corrects them to a receive-construction rate of
-~12% (plausibly 8–15%) and an unmarked remainder of ~74% (71–78%); BOCCB2023S was not
-resampled. Direction matches zht: `被` is a real second-tier strategy, `为...所` the
+comparable. The `受`/`蒙`/`得` rows are raw character presence; a 35-verse
+hand-resample per pool and edition (see PASSIVE VOICE) corrects them to a receive-construction
+rate of ~12% (CUVS) / ~13% (BOCCB2023S) and an unmarked remainder of ~74% / ~71%. Direction matches zht: `被` is a real second-tier strategy, `为...所` the
 rarest, BOCCB2023S somewhat more explicit than CUVS.
 
 **Hand-read since:** pro-drop (two 40-verse samples, 27/34 = 79.4% same-subject continuation
 dropped; see PRO-DROP) and the `将`/`把` non-disposal check (see BA/JIANG). The `得`/`受`/`蒙`
-hand-resample (CUVS) and verse attribution were also done. **Still not done:** a
-BOCCB2023S resample, a second reader and native review.
+hand-resample (both editions) and verse attribution were also done. **Still not done:**
+a second reader and native review.
 
 ---
 
@@ -470,26 +469,35 @@ BOCCB2023S):
 | verses with none of `被`/`受`/`蒙`/`为...所` | ~76% | ~71% |
 | verses with none of the above nor `得` (floor for unmarked) | ≥ ~63% | ≥ ~61% |
 
-**Hand-resample, CUVS only (2026-12-18).** To correct the raw `受`/`蒙`/`得` rows, 35 verses
-were drawn at random (fixed seeds) from each pool and every Greek passive verb in them
+**Hand-resample (2026-12-18).** To correct the raw `受`/`蒙`/`得` rows, 35 verses were drawn at
+random (fixed seeds) from each pool, in each edition, and every Greek passive verb in them
 was read against the Chinese: does `受`/`蒙`/`得` actually render that passive verb as a
-receive-construction (`受洗`, `蒙召`, `得救`, `得安慰`), or is it unrelated (`承受`, `蒙着头`,
-`害怕得很`, `免得`, `得胜`, `来得迟`)?
+receive-construction (`受洗`, `蒙召`, `得救`, `得到赦免`), or is it unrelated (`承受`, `蒙着头`,
+`害怕得很`, `免得`, `得胜`, `变得昏暗`, `看得见`)?
 
-| Pool (CUVS, passive-verb verses) | Pool size | Genuine in 35-verse sample | Estimated genuine verses | % of 2,373 |
-|---|---|---|---|---|
-| `受`/`蒙` present, no `被` | 235 | 26 (74%; 95% interval ~57–86%) | ~175 (134–202) | ~7.4% (5.6–8.5%) |
-| `得` present, no `被`/`受`/`蒙`/`为...所` | 308 | 12 (34%; ~21–51%) | ~105 (65–157) | ~4.4% (2.7–6.6%) |
-| **receive-construction total** | | | **~280** | **~11.8% (8.3–15.1%)** |
+| Pool (passive-verb verses) | Edition | Pool size | Genuine in 35-verse sample | Estimated genuine verses | % of passive verses |
+|---|---|---|---|---|---|
+| `受`/`蒙` present, no `被` | CUVS | 235 | 26 (74%; ~57–86%) | ~175 (134–202) | ~7.4% (5.6–8.5%) |
+| | BOCCB2023S | 298 | 19 (54%; ~38–70%) | ~162 (114–207) | ~6.8% (4.8–8.8%) |
+| `得` present, no `被`/`受`/`蒙`/`为...所` | CUVS | 308 | 12 (34%; ~21–51%) | ~105 (65–157) | ~4.4% (2.7–6.6%) |
+| | BOCCB2023S | 254 | 21 (60%; ~44–74%) | ~152 (111–189) | ~6.4% (4.7–8.0%) |
+| **receive-construction total** | **CUVS** | | | **~280** | **~11.8% (8.3–15.1%)** |
+| | **BOCCB2023S** | | | **~314** | **~13.3% (9.5–16.7%)** |
 
-Two further `得` verses (1 Cor 12:7 `得益处` for `δίδοται`; Col 4:12 `得以完全`) were
-ambiguous and counted as not genuine. The raw rows (`受`/`蒙` 12.2%, `得` 17.2%) thus
-correct to a receive-construction rate of **~12%, plausibly 8–15%**, which agrees with
-zht's ~9–11%. With `被` 13.3% and `为...所` 0.5%, the **unmarked/restructured-active
-remainder is ~74% (plausibly 71–78%)** — in line with zht's ~75–77% and inside the
-earlier bound. Limits: one reader, one sample per pool, verse-level (a verse counts
-once however many passive verbs it holds), and BOCCB2023S was **not** resampled — its
-raw rows (`受`/`蒙` 14.5%, `得` 14.5%) stand uncorrected. Whole-NT sanity check: `被`
+The two editions differ mainly in how `得` is used. CUVS `得` is mostly noise
+(`害怕得很`, `免得`, `得胜`); BOCCB2023S writes the receive-construction with `得到` far
+more often (`得到赦免`, `得到释放`, `得到了安慰`, `得到权柄`) and `得救` is shared. Its `受`/`蒙`
+pool is noisier, with fewer genuine passive renderings (`享受`, `受苦` for non-passive
+verbs, `蒙头`). The raw rows (CUVS `受`/`蒙` 12.2%, `得` 17.2%; BOCCB2023S 14.5%, 14.5%)
+thus correct to a receive-construction rate of **~12% (8–15%) for CUVS and ~13% (9–17%)
+for BOCCB2023S**, both agreeing with zht's ~9–11% within the intervals. With `被`
+(13.3% / 15.8%) and `为...所` (0.5% / 0.4%), the **unmarked/restructured-active remainder
+is ~74% (71–78%) for CUVS and ~71% (67–74%) for BOCCB2023S** — in line with zht's
+~75–77% / ~72–75% and inside the earlier bounds. BOCCB2023S is somewhat more explicit
+on both `被` and receive-construction, as zht found. Limits: one reader, one sample per
+pool, verse-level (a verse counts once however many passive verbs it holds), and the
+ambiguous `得` cases (e.g. `变得强健` for `ἐκραταιοῦτο`, `得知` for `μηνυθείσης`) are
+judgment calls — `得知` was counted as genuine, `变得…` as not. Whole-NT sanity check: `被`
 occurs 464 times in CUVS (identical to the zht CUV count) and 597 in BOCCB2023S.
 
 Confirming the direction of the original spot-check with corpus numbers: the
@@ -537,8 +545,7 @@ receive-construction below — not rare, just easy to miss without a targeted se
 **`受`/`得`/`蒙` receive-construction** — a real second-tier minority strategy: after a CUVS
 hand-resample (35 verses per pool), about 12% of passive-verb verses (plausibly 8–15%;
 raw `受`/`蒙` 12.2% and `得` 17.2% overcount because of non-passive uses) — see the
-table above; zht's corrected estimate was ~9–11%. BOCCB2023S raw rates (14.5% / 14.5%)
-were not corrected. This corrects the original zht 25-verse sample (1 clear instance,
+table above; zht's corrected estimate was ~9–11%. Corrected BOCCB2023S rate ~13%. This corrects the original zht 25-verse sample (1 clear instance,
 called "genuinely rare") and an earlier nine-verse over-generalization from baptism-specific examples. Genuine
 hits (zht resample examples verified as strings in the zhs text; the zhs resample
 added `受逼迫`, `受冤屈`, `受了伤`, `受审问`, `受割礼`, `蒙恩`, `蒙召`, `蒙了光照`, `得安慰`, `得赦免`,
@@ -763,12 +770,12 @@ manual reviews were not.
   demonstratives 11.7% / 8.5%, idiom-corrected ~3.7% (CUVS) / ~0.1% (BOCCB2023S). The
   near-zero BOCCB2023S result again flags the correction method's assumptions
   (demonstratives ~100%; uniform idiomatic base rate), not a true rate of zero.
-- **Passive voice — re-run on a larger population, hand-resampled for CUVS.** 3,014
-  passive tokens / 2,374 verses (zht used 2,012 / 1,662 and the filter couldn't be
-  reproduced): `被` 13.3% / 15.8%, `为...所` 0.5% / 0.4%; CUVS receive-construction ~12%
-  (8–15%) and unmarked ~74% (71–78%) after a 35-verse-per-pool resample. Open: the same
-  resample for BOCCB2023S (raw 14.5% / 14.5% uncorrected), manual review of the `为...所`
-  regex hits, and a second reader.
+- **Passive voice — re-run on a larger population, hand-resampled for both editions.**
+  3,014 passive tokens / 2,374 verses (zht used 2,012 / 1,662 and the filter couldn't be
+  reproduced): `被` 13.3% / 15.8%, `为...所` 0.5% / 0.4%; receive-construction ~12%
+  (8–15%) CUVS and ~13% (9–17%) BOCCB2023S; unmarked ~74% (71–78%) and ~71% (67–74%)
+  after a 35-verse-per-pool resample in each edition. Open: manual review of the
+  `为...所` regex hits, and a second reader.
 - **BA-construction — re-run and hand-read.** Standalone counts (CUVS 345 `将` / 562
   `把`; BOCCB2023S 311 / 762) and the BOCCB2023S `将`+`被` future-passive pattern (32 of
   311, 10.3%) reproduce zht. The non-disposal read found `将` is the future auxiliary in
