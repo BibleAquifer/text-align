@@ -14,8 +14,8 @@ target_edition: CUVS
 target_edition_name: Chinese Union Version (Simplified)
 
 # for migrating alignments from a reference edition (e.g. for diff-migrate or sim-migrate)
-source_edition: LEB
-source_language: eng
+source_edition: CUV
+source_language: zht
 
 alignment_sources: []
 alignment_suffix: LLM-REFINED
