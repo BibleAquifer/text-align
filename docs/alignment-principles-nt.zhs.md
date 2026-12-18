@@ -9,7 +9,7 @@ quoted string against the real zhs target text. Step 3 re-ran the corpus-scale c
 has been rewritten around the re-measured figures** for articles, `将`/`把`, reflexive
 `自己`, and passive voice; any counts quoted in passing in other
 sections are still zht's and are labelled as such. Pro-drop was re-sampled
-(40 verses, one reader), `将`/`把` hand-read, and the `得`/`受`/`蒙` receive-construction
+(two 40-verse samples, one reader), `将`/`把` hand-read, and the `得`/`受`/`蒙` receive-construction
 hand-resampled for CUVS (BOCCB2023S not resampled). Example verse attribution was checked and
 about a dozen inherited citations corrected. Not reviewed by a native Mandarin speaker.
 
@@ -158,10 +158,10 @@ hand-resample per pool (see PASSIVE VOICE) corrects them to a receive-constructi
 resampled. Direction matches zht: `被` is a real second-tier strategy, `为...所` the
 rarest, BOCCB2023S somewhat more explicit than CUVS.
 
-**Hand-read since:** pro-drop (a 40-verse sample, 13/15 = 86.7% same-subject continuation
+**Hand-read since:** pro-drop (two 40-verse samples, 27/34 = 79.4% same-subject continuation
 dropped; see PRO-DROP) and the `将`/`把` non-disposal check (see BA/JIANG). The `得`/`受`/`蒙`
 hand-resample (CUVS) and verse attribution were also done. **Still not done:** a
-BOCCB2023S resample, a larger pro-drop sample, a second reader, and native review.
+BOCCB2023S resample, a second reader and native review.
 
 ---
 
@@ -672,16 +672,38 @@ e.g. Mark 2:12 `那人`, Luke 8:25 `他们`, Luke 9:51 `他就定意`, John 13:3
 subject is carried from the *previous verse* (e.g. Acts 3:10 `认得他是…`) were not counted
 as slots, since the sample is read verse by verse.
 
-**Comparison with zht.** The zht figure was ~94% (33/35); zhs gives 86.7% (13/15). The
-intervals overlap heavily and n is small in both, so this is not evidence of a real
-difference — the zhs sample is smaller because the verse-by-verse reading excludes
-cross-verse continuations. Treat **roughly 85–95% pronoun-drop for same-subject
-coordinate continuation** as the working range, and the introduction/re-establishment
-case as reliably near-100% explicit. This is still one reader, one 40-verse sample, not a
-full-corpus count — clause-boundary classification needs reading judgment that doesn't
-reduce to a token filter. (The zht note that the retracted 76% figure probably mixed
-introduction and continuation populations still stands as the likely explanation of that
-older number.)
+**Second sample (extension).** A further 40 verses (seed 20261221, disjoint from the
+first), same method, gave 19 slots: **14 D, 5 P, 0 N** (73.7% dropped). Combined with the
+first sample: **27 of 34 dropped (79.4%; Wilson 95% ~63–90%), 6 P, 1 N.**
+
+| Sample | n slots | D (dropped) | P (pronoun) | N (noun repeated) |
+|---|---|---|---|---|
+| first 40 verses | 15 | 13 | 1 | 1 |
+| second 40 verses | 19 | 14 | 5 | 0 |
+| **combined** | **34** | **27 (79.4%)** | 6 | 1 |
+
+The extra sample surfaced something the first did not: most of the supplied pronouns
+(4 of the 5 new P slots) follow a clause whose subject is a head-final nominalized or
+relative-clause NP, i.e. a topic-like subject — `吃的人是为主吃的，因**他**感谢神` (Rom
+14:6), `凡从神生的，就不犯罪…**他**也不能犯罪，因为**他**是由神生的` (1 John 3:9, two P),
+and `**他**必提醒你们` after `他在主里面，是我所亲爱…的儿子` (1 Cor 4:17). The fifth, `他怎样显现记在
+下面` (John 21:1), is a narrative aside. Plain coordinate narrative continuation
+(`看见，走后，随即忘了他的相貌如何` Jas 1:24; `耶稣拉着瞎子的手，领他到村外…问他说` Mark 8:23)
+stayed dropped. One counterexample inside the pattern: Rom 14:6's second pair
+(`不吃的人是为主不吃的，也感谢神`) dropped it. Five slots is a hypothesis, not a finding.
+
+**Comparison with zht.** The zht figure was ~94% (33/35); combined zhs is 79.4% (27/34).
+The 95% intervals (~63–90% vs. roughly 81–99%) overlap only slightly, so the zhs rate
+may genuinely be somewhat lower, but both samples are small, one reader classified
+both, and the zhs reading counts slots within a verse by Greek subject identity (which
+admits participle-to-finite pairs and relative-clause subjects the zht method may have
+treated differently). Treat **roughly 80–95% pronoun-drop for same-subject continuation**
+as the working range — lower when the preceding subject is a nominalized/relative NP —
+and the introduction/re-establishment case as reliably near-100% explicit. Still one
+reader and no full-corpus count: clause-boundary classification needs reading judgment
+that doesn't reduce to a token filter. (The zht note that the retracted 76% figure
+probably mixed introduction and continuation populations still stands as a likely
+explanation of that older number.)
 
 ---
 
@@ -727,12 +749,12 @@ passive — `被迁到`, "were moved to" — inside the same clause, a useful re
 Corpus counts below were re-run on CUVS/BOCCB2023S (2026-12-18); hand-read samples and
 manual reviews were not.
 
-- **Pro-drop — re-sampled for zhs, small n.** A corrected-population 40-verse hand-read
-  (seed 20261218, 3,440-verse population) gave 13 of 15 same-subject continuation slots
-  dropped (86.7%; Wilson ~62–96%), against zht's 33 of 35 (~94%). Compatible given the
-  sample sizes; working range ~85–95%. Introduction/re-establishment slots were
-  explicit in every sampled case (~10). Open: a larger sample, and a second reader —
-  this is one reader's classification.
+- **Pro-drop — re-sampled for zhs, two 40-verse samples.** Combined 27 of 34
+  same-subject continuation slots dropped (79.4%, Wilson ~63–90%) against zht's 33 of 35
+  (~94%); the zhs rate may be somewhat lower, driven by explicit `他` after nominalized/
+  relative subjects (5 slots — a hypothesis). Working range ~80–95%. Introduction/
+  re-establishment slots were explicit in every sampled case. Open: a second reader, and
+  a test of the nominalized-subject hypothesis on a targeted sample.
 - **Reflexive `自己` — re-run, agrees with zht.** Genuine reflexive 27.0% / 20.9%, plain
   αὐτός 5.5% / 5.5%, baseline 2.4% / 3.3%; net substitution for plain αὐτός ~3.1% /
   ~2.2%. Open: the reciprocal-vs-plain-pronoun split of the non-`自己` majority is still
