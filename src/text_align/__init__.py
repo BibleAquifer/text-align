@@ -1,10 +1,22 @@
 """Tools for creating and improving Bible text alignments."""
 
 from enum import Enum
+import os
 from pathlib import Path
 import re
 
 from .strongs import normalize_strongs
+
+# Prefer IPv4 for HTTP requests. `biblelib.word` fetches a mappings file from
+# raw.githubusercontent.com at import time with no timeout; on a network whose IPv6 path
+# to GitHub is broken, `requests` waits forever on the IPv6 address and every CLI that
+# imports biblelib appears to hang. Setting this before biblelib is imported (any
+# `text_align` import runs this package __init__ first) makes urllib3 skip IPv6.
+# Set TEXT_ALIGN_ALLOW_IPV6=1 to keep IPv6 (e.g. on an IPv6-only network).
+if not os.environ.get("TEXT_ALIGN_ALLOW_IPV6"):
+    import urllib3.util.connection as _urllib3_connection
+
+    _urllib3_connection.HAS_IPV6 = False
 
 ROOT = Path(__file__).parent.parent.parent
 DATAPATH = ROOT / "data"
