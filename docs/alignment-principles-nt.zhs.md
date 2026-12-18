@@ -143,16 +143,16 @@ not directly comparable to the zht table** (a different, larger population).
 | Strategy | CUVS (n=2,373 verses) | BOCCB2023S (n=2,367) |
 |---|---|---|
 | `被` anywhere in verse | 13.3% (315) | 15.8% (373) |
-| `为...所` (regex + exclusions, see below) | 0.5% (12) | 0.4% (10) |
+| `为...所` agentive passive (regex hits manually reviewed) | 0.2% (5) | 0% (0) |
 | `受`/`蒙` anywhere in verse (raw, uncorrected) | 12.2% (289) | 14.5% (344) |
 | `得` anywhere in verse (raw — mostly complement-particle noise) | 17.2% (409) | 14.5% (344) |
 
 Whole-NT sanity check: `被` occurs 464 times in CUVS (identical to the zht CUV count)
-and 597 in BOCCB2023S. `为...所` pattern verse counts across the whole NT: 33 CUVS /
-23 BOCCB2023S. This is a regex with an automatic exclusion list (`以为`/`称为`/`叫为`/
-`名为`/`认为`/`作为`/`成为`/`行为`/`为何`, no `因为`, no `为止`, no `所以`), **not** the manual
-false-positive review the zht ~27/~18 figures had, so the two are not strictly
-comparable. The `受`/`蒙`/`得` rows are raw character presence; a 35-verse
+and 597 in BOCCB2023S. `为...所` regex hits across the whole NT: 33 CUVS /
+23 BOCCB2023S verses (exclusion list `以为`/`称为`/`叫为`/`名为`/`认为`/`作为`/`成为`/`行为`/`为何`,
+no `因为`, `为止`, `所以`). **Every hit was then read manually** (see PASSIVE VOICE): only
+11 CUVS verses (5 inside passive-verb verses) and 0 BOCCB2023S verses are a genuine
+agentive passive; the rest are benefactive/purposive `为` or character coincidences. The `受`/`蒙`/`得` rows are raw character presence; a 35-verse
 hand-resample per pool and edition (see PASSIVE VOICE) corrects them to a receive-construction
 rate of ~12% (CUVS) / ~13% (BOCCB2023S) and an unmarked remainder of ~74% / ~71%. Direction matches zht: `被` is a real second-tier strategy, `为...所` the
 rarest, BOCCB2023S somewhat more explicit than CUVS.
@@ -463,7 +463,7 @@ BOCCB2023S):
 | Strategy | CUVS | BOCCB2023S |
 |---|---|---|
 | `被` in verse | 13.3% (315) | 15.8% (373) |
-| `为...所` (regex with exclusion list; not manually reviewed) | 0.5% (12) | 0.4% (10) |
+| `为...所` agentive passive (all regex hits read manually; raw regex hits 12 / 10) | 0.2% (5) | 0% (0) |
 | `受`/`蒙` in verse (raw, uncorrected) | 12.2% (289) | 14.5% (344) |
 | `得` in verse (raw; mostly complement-particle noise) | 17.2% (409) | 14.5% (344) |
 | verses with none of `被`/`受`/`蒙`/`为...所` | ~76% | ~71% |
@@ -491,7 +491,7 @@ pool is noisier, with fewer genuine passive renderings (`享受`, `受苦` for n
 verbs, `蒙头`). The raw rows (CUVS `受`/`蒙` 12.2%, `得` 17.2%; BOCCB2023S 14.5%, 14.5%)
 thus correct to a receive-construction rate of **~12% (8–15%) for CUVS and ~13% (9–17%)
 for BOCCB2023S**, both agreeing with zht's ~9–11% within the intervals. With `被`
-(13.3% / 15.8%) and `为...所` (0.5% / 0.4%), the **unmarked/restructured-active remainder
+(13.3% / 15.8%) and `为...所` (0.2% / 0%), the **unmarked/restructured-active remainder
 is ~74% (71–78%) for CUVS and ~71% (67–74%) for BOCCB2023S** — in line with zht's
 ~75–77% / ~72–75% and inside the earlier bounds. BOCCB2023S is somewhat more explicit
 on both `被` and receive-construction, as zht found. Limits: one reader, one sample per
@@ -522,25 +522,45 @@ clause `ἐπιγινωσκόμενοι` ("well known") → CUVS `人所共知�
 people"). A full-corpus pattern search (`为` not preceded by `因` — excludes the
 unrelated conjunction `因为` "because" — followed within a few characters by `所` not
 immediately followed by `以` — excludes `所以` "therefore") finds this construction is
-**far more than a 1-verse curiosity**: the zhs regex finds 33 CUVS and 23 BOCCB2023S
-verses NT-wide (12 / 10 inside passive-verb verses) after an automatic exclusion list
-(`以为`, `称为`, `叫为`, `名为`, `认为`, `作为`, `成为`, `行为`, `为何`). The zht pass instead reported
-~27 / ~18 after *manual* review, so these counts are not strictly comparable and the zhs
-figures have not been manually cleaned. Systematic false-positive categories
-that share the same character sequence but are unrelated constructions — `以为X`
-("think/consider X," not agent-marking `为`), `称为X` ("called/named X," where `所`
-belongs to the following word by coincidence, e.g. `称为所罗门` = "called Solomon"),
-`为X为Y` ("call/count X as Y," e.g. `称他们为义` "count them as righteous"), and `为`
-in its ordinary "for/because of/concerning/until" senses with no following passive
-clause (`为止` "until," `为所信的福音` "for the faith [one] believes"). Representative
-genuine hits: Matt 24:45 `为主人所派` ("appointed by the master"), Rom 1:7 `为神所爱`
-("beloved of God"), Acts 10:22/10:35 `为犹太通国所称赞`/`为主所悦纳` ("praised by
-the whole Jewish nation" / "accepted by the Lord"), 1 Cor 8:3 `神所知道的` ("known by God" — **no `为` in CUVS; not a `为...所` instance**,
-retained as a flagged non-example; BOCCB2023S has `上帝所认识的`, also no `为`). This construction did not surface in the earlier alignment-based
-draft at all — that pass only searched for `被`/`受`/`得`/`蒙` characters, so
-`为...所` instances were silently miscounted as "unmarked." Treat `为`+agent+`所`+verb
-as a real, moderately common marked-passive strategy alongside `被` and the
-receive-construction below — not rare, just easy to miss without a targeted search.
+**a real but small construction in CUVS and absent from BOCCB2023S**. The zhs regex
+returned 33 CUVS and 23 BOCCB2023S verses NT-wide (12 / 10 inside passive-verb verses)
+after an automatic exclusion list (`以为`, `称为`, `叫为`, `名为`, `认为`, `作为`, `成为`, `行为`,
+`为何`). **Every hit was then read manually (2026-12-18).**
+
+*CUVS — 11 genuine verses (12 instances) of 33.* Genuine agentive `为`+agent+`所`+verb:
+Matt 24:45 `为主人所派`, Acts 10:22 `为犹太通国所称赞`, Acts 10:35 `为主所悦纳`, Rom 1:7
+`为神所爱`, Rom 12:21 `为恶所胜`, Rom 14:18 `为神所喜悦，又为人所称许` (two), 1 Cor 6:2
+`为你们所审`, 2 Cor 6:9 `不为人所知`, Gal 4:4 `为女子所生`, Eph 5:10 `为主所喜悦的事`, Phil
+4:18 `为神所收纳、所喜悦的祭物`. Only 5 of these sit in verses SBLGNT tags with a passive
+verb (Acts 10:22, Rom 12:21, 1 Cor 6:2, 2 Cor 6:9, Phil 4:18) — **so 0.2% of passive-verb
+verses, not the 0.5% the regex implied.** The other six render a Greek *adjective or
+deponent/active form* (`ἀγαπητοῖς` "beloved," `εὐάρεστος` "pleasing," `δεκτός`,
+`γενόμενον` "born," and Matt 24:45's active `καταστήσει`) as a Chinese passive: `为...所`
+is a literary way to say "X-ed by Y" regardless of the Greek voice. The remaining 22
+CUVS hits are not passive. Categories, all of which share the character sequence:
+- benefactive/purposive `为` "for/on behalf of" + a `所`-relative: Matt 25:34 `为你们所预备的国`
+  ("prepared *for* you"), Matt 25:41, Mark 5:19 `为你所做的事`, John 6:51, John 17:9,
+  1 Cor 2:9 `为爱他的人所预备的`, 2 Cor 1:7 `为你们所存的盼望`, Eph 3:13, Col 1:25, Phlm 10,
+  Phlm 13, Heb 6:10; Rom 15:31 `为耶路撒冷所办的捐项`;
+- "because of/about" `为`: Acts 4:21, Acts 15:2, Acts 28:20 (`为以色列人所指望的`), 2 Cor 1:11,
+  Phil 1:27;
+- a fixed word containing `为`: Mark 7:6 `假冒为善之人所说`;
+- a different word containing `所`: Acts 7:46 `居所`, Acts 25:26 `有所陈奏`;
+- Heb 2:10 `为万物所属、为万物所本` ("for whom/through whom") — not agentive.
+
+*BOCCB2023S — 0 genuine of 23.* Every hit is `为` "for/about" (`为你所行的奇事`,
+`为万人所流`, `为基督所受的凌辱`, `为自己所犯的…悔改`), a fixed word (`为人处世`, `为所有的`), or `称…为`
+(`称他们为‘我所爱的’`). The earlier ~0.4% was all false positives. BOCCB2023S writes the
+same passive sense with a bare `所`, no `为` (`上帝所爱`, `上帝所认识的`, cf. Rom 1:7 and
+1 Cor 8:3), which this regex does not capture and which was not counted.
+
+The zht document's "~27 CUV / ~18 BOCCB2023T genuine" figures are likely inflated by the
+same benefactive `为…所` forms: they came from a pattern search with a manual exclusion
+list that does not name the benefactive category. **Treat `为`+agent+`所`+verb as a real
+but rare literary passive in CUVS (~11 verses NT-wide) and effectively absent from
+BOCCB2023S**; zht's "moderately common" framing does not carry over. Before marking `为`
+as passive, check whether it means "by" (the agent follows `为`, the patient is the
+clause's subject) or "for" (a beneficiary or purpose).
 
 **`受`/`得`/`蒙` receive-construction** — a real second-tier minority strategy: after a CUVS
 hand-resample (35 verses per pool), about 12% of passive-verb verses (plausibly 8–15%;
@@ -772,10 +792,9 @@ manual reviews were not.
   (demonstratives ~100%; uniform idiomatic base rate), not a true rate of zero.
 - **Passive voice — re-run on a larger population, hand-resampled for both editions.**
   3,014 passive tokens / 2,374 verses (zht used 2,012 / 1,662 and the filter couldn't be
-  reproduced): `被` 13.3% / 15.8%, `为...所` 0.5% / 0.4%; receive-construction ~12%
+  reproduced): `被` 13.3% / 15.8%, `为...所` 0.2% / 0% (all hits read manually); receive-construction ~12%
   (8–15%) CUVS and ~13% (9–17%) BOCCB2023S; unmarked ~74% (71–78%) and ~71% (67–74%)
-  after a 35-verse-per-pool resample in each edition. Open: manual review of the
-  `为...所` regex hits, and a second reader.
+  after a 35-verse-per-pool resample in each edition. Open: a second reader.
 - **BA-construction — re-run and hand-read.** Standalone counts (CUVS 345 `将` / 562
   `把`; BOCCB2023S 311 / 762) and the BOCCB2023S `将`+`被` future-passive pattern (32 of
   311, 10.3%) reproduce zht. The non-disposal read found `将` is the future auxiliary in
