@@ -159,8 +159,10 @@ rarest, BOCCB2023S somewhat more explicit than CUVS.
 
 **Hand-read since:** pro-drop (two 40-verse samples, 27/34 = 79.4% same-subject continuation
 dropped; see PRO-DROP) and the `将`/`把` non-disposal check (see BA/JIANG). The `得`/`受`/`蒙`
-hand-resample (both editions) and verse attribution were also done. **Still not done:**
-a second reader and native review.
+hand-resample (both editions) and verse attribution were also done. **Not available in this
+setting:** a second reader (a fresh agent classifying the same items blind was declined
+as out of scope) and native-speaker review — every hand-classified count in this
+document is one reader's judgment.
 
 ---
 
@@ -717,7 +719,23 @@ and `**他**必提醒你们` after `他在主里面，是我所亲爱…的儿�
 下面` (John 21:1), is a narrative aside. Plain coordinate narrative continuation
 (`看见，走后，随即忘了他的相貌如何` Jas 1:24; `耶稣拉着瞎子的手，领他到村外…问他说` Mark 8:23)
 stayed dropped. One counterexample inside the pattern: Rom 14:6's second pair
-(`不吃的人是为主不吃的，也感谢神`) dropped it. Five slots is a hypothesis, not a finding.
+(`不吃的人是为主不吃的，也感谢神`) dropped it. Five slots was a hypothesis, and it was
+then tested (below).
+
+**Targeted test of the nominalized-subject hypothesis (2026-12-18).** Population: NT
+verses with a nominative `ὁ`+participle subject and at least one later finite 3rd-person
+indicative verb (226 verses); 30 drawn at random (seed 20261222) and read in CUVS. Eleven
+same-subject continuation slots after such a subject: **9 dropped, 2 supplied** (82%) —
+plain narrative `放猪的看见这事就逃跑了，去告诉城里和乡下的人` (Luke 8:34), `凡听见的人都惊奇，说`
+(Acts 9:21), `人若批评弟兄，论断弟兄，就是批评律法，论断律法` (Jas 4:11, two), `人听了道…被…挤住了，
+便结不出成熟的子粒来` (Luke 8:14, two); supplied: `它被摔在地上` (Rev 12:9), `他审判，争战`
+(Rev 19:11, first verb). So on its own this sample does **not** show a strong `他` effect:
+82% dropped is close to the 90% (26/29) for all other slots. Pooling it with the five
+original nominalized/relative slots gives 10 dropped / 6 supplied (62.5%) against 26 / 3
+(90%) elsewhere — a difference that is suggestive but partly circular, since the
+hypothesis was formed from those five slots. **Verdict: not established.** Treat
+explicit `他` after a nominalized or relative subject as possible, especially in
+Pauline/Johannine argument prose (Rom 14:6, 1 John 3:9), not as a rule.
 
 **Comparison with zht.** The zht figure was ~94% (33/35); combined zhs is 79.4% (27/34).
 The 95% intervals (~63–90% vs. roughly 81–99%) overlap only slightly, so the zhs rate
@@ -725,8 +743,8 @@ may genuinely be somewhat lower, but both samples are small, one reader classifi
 both, and the zhs reading counts slots within a verse by Greek subject identity (which
 admits participle-to-finite pairs and relative-clause subjects the zht method may have
 treated differently). Treat **roughly 80–95% pronoun-drop for same-subject continuation**
-as the working range — lower when the preceding subject is a nominalized/relative NP —
-and the introduction/re-establishment case as reliably near-100% explicit. Still one
+as the working range (possibly lower after a nominalized/relative subject — a pattern
+the targeted test did not establish) and the introduction/re-establishment case as reliably near-100% explicit. Still one
 reader and no full-corpus count: clause-boundary classification needs reading judgment
 that doesn't reduce to a token filter. (The zht note that the retracted 76% figure
 probably mixed introduction and continuation populations still stands as a likely
@@ -778,10 +796,11 @@ manual reviews were not.
 
 - **Pro-drop — re-sampled for zhs, two 40-verse samples.** Combined 27 of 34
   same-subject continuation slots dropped (79.4%, Wilson ~63–90%) against zht's 33 of 35
-  (~94%); the zhs rate may be somewhat lower, driven by explicit `他` after nominalized/
-  relative subjects (5 slots — a hypothesis). Working range ~80–95%. Introduction/
-  re-establishment slots were explicit in every sampled case. Open: a second reader, and
-  a test of the nominalized-subject hypothesis on a targeted sample.
+  (~94%); the zhs rate may be somewhat lower, possibly driven by explicit `他` after
+  nominalized/relative subjects (5 slots; a targeted 11-slot test found 9 dropped, 2
+  supplied — not established). Working range ~80–95%. Introduction/
+  re-establishment slots were explicit in every sampled case. Open: a larger
+  targeted sample, if the pattern matters for the prompt.
 - **Reflexive `自己` — re-run, agrees with zht.** Genuine reflexive 27.0% / 20.9%, plain
   αὐτός 5.5% / 5.5%, baseline 2.4% / 3.3%; net substitution for plain αὐτός ~3.1% /
   ~2.2%. Open: the reciprocal-vs-plain-pronoun split of the non-`自己` majority is still
@@ -794,7 +813,7 @@ manual reviews were not.
   3,014 passive tokens / 2,374 verses (zht used 2,012 / 1,662 and the filter couldn't be
   reproduced): `被` 13.3% / 15.8%, `为...所` 0.2% / 0% (all hits read manually); receive-construction ~12%
   (8–15%) CUVS and ~13% (9–17%) BOCCB2023S; unmarked ~74% (71–78%) and ~71% (67–74%)
-  after a 35-verse-per-pool resample in each edition. Open: a second reader.
+  after a 35-verse-per-pool resample in each edition. Open: none beyond the document-wide limits (one reader, no native review).
 - **BA-construction — re-run and hand-read.** Standalone counts (CUVS 345 `将` / 562
   `把`; BOCCB2023S 311 / 762) and the BOCCB2023S `将`+`被` future-passive pattern (32 of
   311, 10.3%) reproduce zht. The non-disposal read found `将` is the future auxiliary in
@@ -809,5 +828,11 @@ manual reviews were not.
   `她父亲`) were replaced with verified examples; 1 Cor 8:3 was demoted to a non-example.
   Not checked: that each example is the best illustration of its claim, and
   glosses/translations in the English parentheticals.
+- **Single-reader limitation.** Every hand-classified count (pro-drop, `将`/`把`
+  non-disposal, `受`/`蒙`/`得` resamples, `为...所` hits) is one reader's judgment, and
+  that reader is the same model family that drafted the doc, so shared blind spots are
+  possible. A blind second reader was considered and set aside as out of scope here.
 - **Native-speaker/Mandarin-linguist review** — no native-speaker review has happened
-  yet for any finding in this document.
+  for any finding in this document, and none is available in this setting. The doc
+  should be treated as a draft until a Mandarin-literate reviewer has checked at least
+  the pro-drop, `将`/`把`, `为`-passive and `受`/`蒙`/`得` calls.
