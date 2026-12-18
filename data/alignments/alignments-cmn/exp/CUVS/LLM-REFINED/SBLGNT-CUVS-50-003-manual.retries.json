@@ -1,0 +1,10 @@
+{
+  "edition": "CUVS",
+  "chapter_id": "50003",
+  "passes": 1,
+  "retried_verses": [
+    "50003003",
+    "50003004",
+    "50003016"
+  ]
+}
