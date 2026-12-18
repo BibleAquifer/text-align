@@ -9,7 +9,9 @@ quoted string against the real zhs target text. Step 3 re-ran the corpus-scale c
 has been rewritten around the re-measured figures** for articles, `将`/`把`, reflexive
 `自己`, and passive voice; any counts quoted in passing in other
 sections are still zht's and are labelled as such. Pro-drop was re-sampled
-(40 verses, one reader) and `将`/`把` hand-read; the `得`-noise hand-resample was not re-run. Not reviewed by a native Mandarin speaker.
+(40 verses, one reader), `将`/`把` hand-read, and the `得`/`受`/`蒙` receive-construction
+hand-resampled for CUVS (BOCCB2023S not resampled). Example verse attribution was checked and
+about a dozen inherited citations corrected. Not reviewed by a native Mandarin speaker.
 
 Guidelines used by `refine-alignment` when aligning Bible translations into Simplified
 Chinese against the Greek New Testament (SBLGNT) source.
@@ -45,10 +47,15 @@ removed, in the NT text of CUVS and BOCCB2023S. 138 matched verbatim. The other 
 fixed or flagged: CUV-attributed quotes containing `上帝` were changed to CUVS's `神`
 (1 Cor 3:16, Rom 1:7); 1 Cor 8:3 is not a `为...所` instance in either zhs edition;
 Matt 6:29 had a mis-excerpted `他`; and two illustrations (`永生的道`/`圣洁的恩典`) and
-the Mark 6:22 `她父亲` citation could not be located and are marked **[UNVERIFIED]**.
+the Mark 6:22 `她父亲` example were replaced after a verse-attribution check (below).
 A string matching the corpus proves the quote is real, not that it sits at the cited
-verse or illustrates the claimed construction — verse attribution of the converted
-examples has not been re-checked.
+verse or illustrates the claimed construction, so a second pass checked attribution:
+each Chinese quote was searched at its cited verse, and Greek quotes were matched to the
+cited verse in SBLGNT. About a dozen zht citations were wrong (Acts 23:7→Luke 23:7,
+John 4:19→Luke 17:16, John 5:35→Luke 3:15, John 8:58→John 18:5-8, John 17:5→John 16:4,
+Acts 4:5→Acts 5:12, Acts 22:24→Acts 21:35, 1 Cor 4:9→2 Cor 6:9, John 8:33→John 7:47,
+2 Pet 2:12→Jude 10, Matt 26:75→Matt 3:6/3:16, and `自相纷争`→Matt 12:26) and were
+corrected; the zht doc should get the same fixes.
 
 ---
 
@@ -145,14 +152,16 @@ and 597 in BOCCB2023S. `为...所` pattern verse counts across the whole NT: 33 
 23 BOCCB2023S. This is a regex with an automatic exclusion list (`以为`/`称为`/`叫为`/
 `名为`/`认为`/`作为`/`成为`/`行为`/`为何`, no `因为`, no `为止`, no `所以`), **not** the manual
 false-positive review the zht ~27/~18 figures had, so the two are not strictly
-comparable. The `受`/`蒙`/`得` rows are raw character presence; the 35-verse hand-resample
-that corrected `得` noise in zht was **not** redone, so no "unmarked remainder" figure
-is given. Direction matches zht: `被` is a real second-tier strategy, `为...所` the
+comparable. The `受`/`蒙`/`得` rows are raw character presence; a CUVS-only 35-verse
+hand-resample per pool (see PASSIVE VOICE) corrects them to a receive-construction rate of
+~12% (plausibly 8–15%) and an unmarked remainder of ~74% (71–78%); BOCCB2023S was not
+resampled. Direction matches zht: `被` is a real second-tier strategy, `为...所` the
 rarest, BOCCB2023S somewhat more explicit than CUVS.
 
 **Hand-read since:** pro-drop (a 40-verse sample, 13/15 = 86.7% same-subject continuation
-dropped; see PRO-DROP) and the `将`/`把` non-disposal check (see BA/JIANG). **Still not
-re-run:** the `得` hand-resample, and verse-attribution of the converted examples.
+dropped; see PRO-DROP) and the `将`/`把` non-disposal check (see BA/JIANG). The `得`/`受`/`蒙`
+hand-resample (CUVS) and verse attribution were also done. **Still not done:** a
+BOCCB2023S resample, a larger pro-drop sample, a second reader, and native review.
 
 ---
 
@@ -230,7 +239,7 @@ Example: `ὁ θεὸς` → `神` alone (CUVS; BOCCB2023S writes `上帝`) — 
 The minority branch that *can* supply a target word is demonstrative/anaphoric
 reference (`这`/`那`), confirmed in the sample:
 
-- Acts 23:7 `ἐν ταύταις ταῖς ἡμέραις` ("in those days") → CUVS `那时` — both editions
+- Luke 23:7 `ἐν ταύταις ταῖς ἡμέραις` ("in those days") → CUVS `那时` — both editions
   agree (BOCCB2023S: `那时`).
 - Acts 25:7 `οἱ ἀπὸ Ἱεροσολύμων καταβεβηκότες Ἰουδαῖοι` ("the Jews who had come down
   from Jerusalem") → CUVS `那些从耶路撒冷下来的犹太人` — both editions agree (BOCCB2023S:
@@ -251,29 +260,30 @@ kind of clause it is heading — confirmed against a 20-verse spot-check spannin
 Matthew, Mark, Luke, John, Acts, 1–2 Corinthians, and Philippians/1 Thessalonians:
 
 1. **Predicate-nominal identity "was X"** — `是` is the clear majority default.
-   Examples: Matt 14:26 `Φάντασμά ἐστιν` → `是个鬼怪`; John 4:19 `Σαμαρίτης ἦν` →
-   `是撒马利亚人`; 1 Cor 3:16 `ναὸς θεοῦ ἐστε` → `你们是神的殿`.
+   Examples: Matt 14:26 `Φάντασμά ἐστιν` → `是个鬼怪`; Luke 17:16 `αὐτὸς ἦν Σαμαρίτης` →
+   `这人是撒马利亚人`; 1 Cor 3:16 `ναὸς θεοῦ ἐστε` → `你们是神的殿`.
 2. **Emphatic identity `就是`** — real and not rare, and critically, **independently
    confirmed in BOTH editions at different verses**, directly refuting an earlier
-   (retracted) claim that `就是` was CUVMPS-specific: John 5:35 (`μήποτε αὐτὸς εἴη ὁ
+   (retracted) claim that `就是` was CUVMPS-specific: Luke 3:15 (`μήποτε αὐτὸς εἴη ὁ
    χριστός`, "whether he might be the Christ") → BOCCB2023S `也许约翰就是基督` (CUVS uses
    plain `是` here — the *opposite* direction of the earlier retracted claim); John
    14:21 (`ἐκεῖνός ἐστιν ὁ ἀγαπῶν με`) → both editions independently use `就是` (CUVS
-   `这人就是爱我的`; BOCCB2023S `就是爱我的人`); John 8:58 (`Ἐγώ εἰμι`, the divine
-   self-declaration) → both editions independently use `就是` (`我就是`); 1 Cor 3:16 →
+   `这人就是爱我的`; BOCCB2023S `就是爱我的人`); John 18:5-8 (`Ἐγώ εἰμι`, the divine
+   self-declaration) → both editions independently use `我就是` (CUVS and BOCCB2023S
+   both at 18:5/18:6/18:8; at John 8:58 neither does — CUVS `就有了我`, BOCCB2023S `我就已经存在了`); 1 Cor 3:16 →
    BOCCB2023S adds `就是` (`你们就是上帝的殿`) where CUVS uses plain `是`. The pattern:
    `就是` tends to appear on a fronted/marked/emphatic predicate-nominal construction in
    the Greek, but which specific instances get it is a real per-translator, per-verse
    choice — not a fixed rule, and not limited to either edition.
 3. **Comitative "was with"** — a compound verb, not bare copula + preposition. Mark
-   2:19 / John 17:5 (`ἦν ... μετ' αὐτῶν` / `ἤμην ... μεθ' ὑμῶν`) → CUVS consistently uses
+   2:19 / John 16:4 (`ἦν ... μετ' αὐτῶν` / `ἤμην ... μεθ' ὑμῶν`) → CUVS consistently uses
    `同在` (`同在的时候`, `我与你们同在`); BOCCB2023S consistently uses a different
    surface form for the same strategy, `在一起` (`还在一起`, `跟你们在一起`) — same
    underlying comitative-copula strategy, different lexical realization per edition.
 4. **Existential "there is/was"** — `有`. John 1:1 `ἦν ὁ λόγος` → `太初有道`; John 5:26
    (a "having life in himself" construction) similarly uses `有`.
-5. **Locative "to be at"** — `在`. Acts 4:37/5:12 (people "were" together at a place) →
-   `在...廊下`/`在一处`.
+5. **Locative "to be at"** — `在`. Acts 5:12 (people "were" together at a place) → `在所罗门的廊下`;
+   Acts 2:44 → `都在一处`.
 
 ---
 
@@ -283,11 +293,10 @@ Matthew, Mark, Luke, John, Acts, 1–2 Corinthians, and Philippians/1 Thessaloni
 sample pulled for this document performing at least four distinct roles:
 
 1. **Possessive/genitive marker** — secondary to the genitive-case Greek noun/pronoun.
-   Matt 18:23 `τῶν δούλων αὐτοῦ` → `他仆人` (with `的` between pronoun and noun in the
-   fuller form `他的仆人`, both attested depending on phrasing).
+   Matt 18:23 `τῶν δούλων αὐτοῦ` → `他仆人` (CUVS; the fuller `他的仆人` is also attested,
+   e.g. Matt 8:13, depending on phrasing).
 2. **Attributive-adjective linker** — secondary to the adjective it links; seen
-   throughout. **[UNVERIFIED — the zht illustrations `永生的道`/`圣洁的恩典` were not found
-   in CUVS or BOCCB2023S; re-source an NT example.]**
+   e.g. 1 Pet 2:9 `ἔθνος ἅγιον` → CUVS `圣洁的国度`, 1 Pet 2:5 `ἱεράτευμα ἅγιον` → `圣洁的祭司`.
 3. **Nominalizer for substantive participles** — always secondary to the participle it
    nominalizes. Confirmed repeatedly: John 3:16-style `ὁ πιστεύων` constructions and
    Rom 12:8-style lists of substantive participles (`ὁ παρακαλῶν... ὁ μεταδιδοὺς... ὁ
@@ -417,13 +426,14 @@ each joined to CUVS/BOCCB2023S verse text, plus a zero-trigger control populatio
 *Even a genuine Greek reflexive pronoun renders as `自己` only a minority of the time* —
 27.0% / 20.9%, not a near-default. The zht pass read a 20-verse sample of the
 non-`自己` majority and found a small reciprocal branch (`彼此` / `自相`, ~6.6% of those
-cases — e.g. Acts 15:39's mutual disagreement, or `ἐφ᾽ ἑαυτὴν` "against itself" rendered
-`自相纷争`) and a much larger plain-pronoun/no-marker branch (~93%) where a reflexive
+cases — e.g. Acts 15:39's mutual separation `彼此分开`, or Matt 12:26 `ἐφ᾽ ἑαυτὸν` "against
+himself" rendered `自相纷争`) and a much larger plain-pronoun/no-marker branch (~93%) where a reflexive
 possessive or object renders as an ordinary pronoun with no distinct reflexivity marking.
 **That hand-read split was done on the zht text and has not been repeated for zhs**; the
 qualitative reading is expected to carry over (same Mandarin grammar) but the percentages
-are zht's. The zht illustration (Mark 6:22 `她父亲`) could not be located in either zhs
-edition and is **[UNVERIFIED — re-source]**. Chinese frequently doesn't mark reflexive
+are zht's. Clear plain-pronoun/no-marker case: Matt 9:21 `ἔλεγεν γὰρ ἐν ἑαυτῇ` → CUVS `因为她心里说`,
+BOCCB2023S `因为她心想` (no `自己` in either; the zht Mark 6:22 `她父亲` example was a
+miscitation and has been dropped). Chinese frequently doesn't mark reflexive
 possession when the antecedent is already the clause's subject and no ambiguity results.
 
 *Plain-`αὐτός` substitution is genuinely narrow.* Comparing the plain-`αὐτός` population
@@ -460,12 +470,27 @@ BOCCB2023S):
 | verses with none of `被`/`受`/`蒙`/`为...所` | ~76% | ~71% |
 | verses with none of the above nor `得` (floor for unmarked) | ≥ ~63% | ≥ ~61% |
 
-The `得` hand-resample that zht used to correct for particle noise was **not** redone, so
-a single corrected "receive-construction" rate is not given. Bounding it instead: the
-last two rows put the unmarked/restructured-active share between ~61–63% (counting every
-`得` as a marker) and ~71–76% (counting none), i.e. a clear majority either way, in line
-with zht's ~72–77%. Whole-NT sanity check: `被` occurs 464 times in CUVS (identical to the
-zht CUV count) and 597 in BOCCB2023S.
+**Hand-resample, CUVS only (2026-12-18).** To correct the raw `受`/`蒙`/`得` rows, 35 verses
+were drawn at random (fixed seeds) from each pool and every Greek passive verb in them
+was read against the Chinese: does `受`/`蒙`/`得` actually render that passive verb as a
+receive-construction (`受洗`, `蒙召`, `得救`, `得安慰`), or is it unrelated (`承受`, `蒙着头`,
+`害怕得很`, `免得`, `得胜`, `来得迟`)?
+
+| Pool (CUVS, passive-verb verses) | Pool size | Genuine in 35-verse sample | Estimated genuine verses | % of 2,373 |
+|---|---|---|---|---|
+| `受`/`蒙` present, no `被` | 235 | 26 (74%; 95% interval ~57–86%) | ~175 (134–202) | ~7.4% (5.6–8.5%) |
+| `得` present, no `被`/`受`/`蒙`/`为...所` | 308 | 12 (34%; ~21–51%) | ~105 (65–157) | ~4.4% (2.7–6.6%) |
+| **receive-construction total** | | | **~280** | **~11.8% (8.3–15.1%)** |
+
+Two further `得` verses (1 Cor 12:7 `得益处` for `δίδοται`; Col 4:12 `得以完全`) were
+ambiguous and counted as not genuine. The raw rows (`受`/`蒙` 12.2%, `得` 17.2%) thus
+correct to a receive-construction rate of **~12%, plausibly 8–15%**, which agrees with
+zht's ~9–11%. With `被` 13.3% and `为...所` 0.5%, the **unmarked/restructured-active
+remainder is ~74% (plausibly 71–78%)** — in line with zht's ~75–77% and inside the
+earlier bound. Limits: one reader, one sample per pool, verse-level (a verse counts
+once however many passive verbs it holds), and BOCCB2023S was **not** resampled — its
+raw rows (`受`/`蒙` 14.5%, `得` 14.5%) stand uncorrected. Whole-NT sanity check: `被`
+occurs 464 times in CUVS (identical to the zht CUV count) and 597 in BOCCB2023S.
 
 Confirming the direction of the original spot-check with corpus numbers: the
 Greek passive verb is most often rendered with a plain Chinese verb carrying no passive
@@ -483,7 +508,7 @@ underscoring that this is a real translator choice, not a fixed rule.
 
 **A genuinely new finding from this raw-text pass, now confirmed and scaled to the
 full corpus**: a classical/literary passive-marking construction, `为`+agent+`所`+verb
-(distinct from `被`), first surfaced from only 2 instances in one verse (1 Cor 4:9):
+(distinct from `被`), first surfaced from only 2 instances in one verse (2 Cor 6:9):
 `ἀγνοούμενοι` ("unknown") → CUVS `不为人所知` ("not known by people"); the parallel
 clause `ἐπιγινωσκόμενοι` ("well known") → CUVS `人所共知的` ("commonly known by
 people"). A full-corpus pattern search (`为` not preceded by `因` — excludes the
@@ -509,16 +534,16 @@ draft at all — that pass only searched for `被`/`受`/`得`/`蒙` characters,
 as a real, moderately common marked-passive strategy alongside `被` and the
 receive-construction below — not rare, just easy to miss without a targeted search.
 
-**`受`/`得`/`蒙` receive-construction** — a real second-tier minority strategy. Raw `受`/`蒙`
-presence is 12.2% (CUVS) / 14.5% (BOCCB2023S) of passive-verb verses, before removing
-non-passive uses; `得` (17.2% / 14.5% raw) is mostly noise and was not corrected for zhs.
-The zht corrected estimate was ~9–11%; the zhs raw figures are consistent with that
-once non-passive `受`/`蒙` uses are removed, but that removal was **not** done. This
-corrects the original zht 25-verse sample (1 clear instance, called "genuinely rare")
-and an earlier nine-verse over-generalization from baptism-specific examples. Genuine
-hits from the zht 35-verse resample (examples verified as strings in the zhs text, not
-re-sampled): Matt 26:75-style
-`ἐβαπτίζοντο`/`ἐβαπτίσθη` → `受...洗` (baptism, confirmed in both editions); John 8:33
+**`受`/`得`/`蒙` receive-construction** — a real second-tier minority strategy: after a CUVS
+hand-resample (35 verses per pool), about 12% of passive-verb verses (plausibly 8–15%;
+raw `受`/`蒙` 12.2% and `得` 17.2% overcount because of non-passive uses) — see the
+table above; zht's corrected estimate was ~9–11%. BOCCB2023S raw rates (14.5% / 14.5%)
+were not corrected. This corrects the original zht 25-verse sample (1 clear instance,
+called "genuinely rare") and an earlier nine-verse over-generalization from baptism-specific examples. Genuine
+hits (zht resample examples verified as strings in the zhs text; the zhs resample
+added `受逼迫`, `受冤屈`, `受了伤`, `受审问`, `受割礼`, `蒙恩`, `蒙召`, `蒙了光照`, `得安慰`, `得赦免`,
+`得救`, `得荣耀`, `得了释放`): Matt 3:6/3:16
+`ἐβαπτίζοντο`/`βαπτισθεὶς` → `受他的洗`/`受了洗` (baptism, both editions); John 7:47
 `πεπλάνησθε` ("you are deceived") → CUVS `你们也受了迷惑`; Mark 10:38-39
 `βαπτίζομαι`/`βαπτισθῆναι` → CUVS `我所受的洗，你们能受吗`; Luke 16:25's
 `ὀδυνᾶσαι`/`παρακαλεῖται` in the same verse → CUVS `也受过苦...如今他在这里得安慰，你倒
@@ -539,7 +564,7 @@ two editions still frequently diverge on the *same* verse (1 Cor 8:5 `λεγόμ
 `心里相信就可以称义`) — `被` is a live option for either editor, but which verses get it is a
 per-translator choice, not predictable from the Greek voice morphology alone.
 
-**A reflexive/self-directed conversion, also new to this pass**: 2 Pet 2:12
+**A reflexive/self-directed conversion, also new to this pass**: Jude 10
 `φθείρονται` ("are destroyed/corrupted") → CUVS `败坏了自己` ("ruin themselves") —
 Greek passive recast as an active verb with a reflexive object, a fourth distinct
 restructuring strategy alongside unmarked/`为...所`/`受`-construction.
@@ -602,7 +627,7 @@ complement pattern.
 Like Indonesian, Mandarin subject-pronoun use is discourse-driven, not
 grammar-driven — visible throughout every sample pulled for this document. A pronoun
 tends to be supplied when a clause introduces or re-establishes a subject/topic, and
-dropped when a coordinate clause continues the same topic. Example: Acts 4:5's `ἦσαν
+dropped when a coordinate clause continues the same topic. Example: Acts 5:12's `ἦσαν
 ὁμοθυμαδὸν ἅπαντες ἐν τῇ Στοᾷ Σολομῶντος` → CUVS `他们都同心合意地在所罗门的廊下` (subject
 supplied once, continuing from the prior clause's established topic).
 
@@ -663,8 +688,8 @@ older number.)
 ## LOCATIVE POSTPOSITIONS (里/上/中/内) **[zhs]**
 
 Mandarin places location words *after* the noun they modify (postpositional), unlike
-Greek's prepositions. Confirmed throughout every sample: Acts 22:24 `ἐπὶ τὰς σκάλας`
-("to the barracks/steps") → CUVS `到了台阶上`; Mark 1:5 `ἐν τῷ Ἰορδάνῃ ποταμῷ` → `在约旦
+Greek's prepositions. Confirmed throughout every sample: Acts 21:35 `ἐπὶ τοὺς ἀναβαθμούς`
+("to the steps") → CUVS `到了台阶上`; Mark 1:5 `ἐν τῷ Ἰορδάνῃ ποταμῷ` → `在约旦
 河里`. **Orthography:** Simplified uses `里` for both zht `裏` and `裡` (see "Script and edition
 facts" above). Each locative
 has its own dominant sense (containment `里`, surface `上`, "amid/among" `中`) —
@@ -711,16 +736,17 @@ manual reviews were not.
 - **Reflexive `自己` — re-run, agrees with zht.** Genuine reflexive 27.0% / 20.9%, plain
   αὐτός 5.5% / 5.5%, baseline 2.4% / 3.3%; net substitution for plain αὐτός ~3.1% /
   ~2.2%. Open: the reciprocal-vs-plain-pronoun split of the non-`自己` majority is still
-  zht's 20-verse hand-read; Mark 6:22 illustration needs re-sourcing.
+  zht's 20-verse hand-read; the Mark 6:22 illustration was replaced (Matt 9:21).
 - **Articles — re-run, agrees with zht.** Upper bound 19.9% / 16.8%, minus
   demonstratives 11.7% / 8.5%, idiom-corrected ~3.7% (CUVS) / ~0.1% (BOCCB2023S). The
   near-zero BOCCB2023S result again flags the correction method's assumptions
   (demonstratives ~100%; uniform idiomatic base rate), not a true rate of zero.
-- **Passive voice — re-run on a larger population; marked-strategy rates only.** 3,014
+- **Passive voice — re-run on a larger population, hand-resampled for CUVS.** 3,014
   passive tokens / 2,374 verses (zht used 2,012 / 1,662 and the filter couldn't be
-  reproduced): `被` 13.3% / 15.8%, `为...所` 0.5% / 0.4%, raw `受`/`蒙` 12.2% / 14.5%,
-  unmarked ≥ ~61–63% (floor) and ~71–76% (excluding `得`). Open: the `得` hand-resample,
-  removal of non-passive `受`/`蒙`, and manual review of the `为...所` regex hits.
+  reproduced): `被` 13.3% / 15.8%, `为...所` 0.5% / 0.4%; CUVS receive-construction ~12%
+  (8–15%) and unmarked ~74% (71–78%) after a 35-verse-per-pool resample. Open: the same
+  resample for BOCCB2023S (raw 14.5% / 14.5% uncorrected), manual review of the `为...所`
+  regex hits, and a second reader.
 - **BA-construction — re-run and hand-read.** Standalone counts (CUVS 345 `将` / 562
   `把`; BOCCB2023S 311 / 762) and the BOCCB2023S `将`+`被` future-passive pattern (32 of
   311, 10.3%) reproduce zht. The non-disposal read found `将` is the future auxiliary in
@@ -728,9 +754,12 @@ manual reviews were not.
   (~50%), while `把` was clean in both. The zht ~1–2% tail does not carry over (zht's
   tokenizer fused these forms). Open: the BOCCB2023S ~155 is an approximate hand-count
   of follower tokens in context, not a verse-by-verse Greek check.
-- **Example verse attribution.** All converted examples were verified as real strings
-  in the zhs text, not as occurring at the cited verse or illustrating the stated
-  construction. Three illustrations (`永生的道`/`圣洁的恩典`, Mark 6:22 `她父亲`) are
-  **[UNVERIFIED]**; 1 Cor 8:3 was demoted to a non-example.
+- **Example verse attribution — checked.** Every Chinese quote with a cited verse was
+  searched at that verse in CUVS/BOCCB2023S and every adjacent Greek quote matched in
+  SBLGNT; about a dozen inherited zht miscitations were corrected (see Methodology).
+  Two zht illustrations that could not be placed anywhere (`永生的道`/`圣洁的恩典`, Mark 6:22
+  `她父亲`) were replaced with verified examples; 1 Cor 8:3 was demoted to a non-example.
+  Not checked: that each example is the best illustration of its claim, and
+  glosses/translations in the English parentheticals.
 - **Native-speaker/Mandarin-linguist review** — no native-speaker review has happened
   yet for any finding in this document.
